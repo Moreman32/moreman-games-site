@@ -79,7 +79,7 @@
       transform: scale(1.05);
     }
 
-    .coming-soon-banner {
+    .store-banner {
       background: linear-gradient(135deg, rgba(0,255,255,0.15), rgba(255,215,0,0.1));
       border: 1px solid rgba(0,255,255,0.5);
       border-radius: 12px;
@@ -87,52 +87,6 @@
       text-align: center;
       margin-bottom: 24px;
       font-size: 1em;
-    }
-
-    .coming-soon-banner .badge {
-      display: inline-block;
-      background: #00ffff;
-      color: #000;
-      font-weight: bold;
-      font-size: 0.75em;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      padding: 3px 10px;
-      border-radius: 20px;
-      margin-bottom: 6px;
-    }
-
-    .btn-disabled {
-      display: inline-block;
-      margin: 8px 5px;
-      padding: 10px 20px;
-      background-color: rgba(255,255,255,0.1);
-      color: rgba(255,255,255,0.4);
-      font-weight: bold;
-      border-radius: 6px;
-      text-decoration: none;
-      border: 1px dashed rgba(255,255,255,0.25);
-      cursor: not-allowed;
-      position: relative;
-    }
-
-    .btn-disabled::after {
-      content: 'скоро';
-      position: absolute;
-      top: -8px;
-      right: -4px;
-      background: #ffa500;
-      color: #000;
-      font-size: 0.6em;
-      font-weight: bold;
-      padding: 1px 5px;
-      border-radius: 8px;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
-    .btn-disabled.en-label::after {
-      content: 'soon';
     }
 
     footer {
@@ -200,9 +154,12 @@
   <!-- ============ RUSSIAN ============ -->
   <div data-lang="ru">
 
-    <div class="coming-soon-banner">
-      <div class="badge">App Store</div><br>
-      Cyprus Explore уже доступен в App Store. Версия для Google Play появится скоро.
+    <div class="store-banner">
+      <strong>Cyprus Explore теперь доступен в Google Play</strong>
+      <div class="btn-group">
+        <a href="https://play.google.com/store/apps/details?id=com.moreman32.cyprusexplore" class="btn" target="_blank" rel="noopener"><i class="fab fa-google-play" aria-hidden="true"></i> Google Play</a>
+        <a href="https://apps.apple.com/ru/app/cyprus-explore/id6778148788" class="btn" target="_blank" rel="noopener"><i class="fab fa-apple" aria-hidden="true"></i> App Store</a>
+      </div>
     </div>
 
     <p style="text-align:center; color:#ffa500; margin-top:0;">Ваш персональный гид по Кипру</p>
@@ -223,12 +180,7 @@
       <li><strong>Достижения и лидерборд</strong> — зарабатывайте ачивменты за активность и соревнуйтесь с другими путешественниками.</li>
     </ul>
 
-    <p>Работает без регистрации. Поддерживает вход через Email, Google и Apple. Уже доступно для iOS, скоро для Android.</p>
-
-    <div class="btn-group">
-      <a href="https://apps.apple.com/ru/app/cyprus-explore/id6778148788" class="btn" target="_blank" rel="noopener"><i class="fab fa-apple"></i> App Store</a>
-      <span class="btn-disabled"><i class="fab fa-google-play"></i> Google Play</span>
-    </div>
+    <p>Работает без регистрации. Поддерживает вход через Email, Google и Apple. Доступно для Android и iOS.</p>
 
     <div class="btn-group">
       <a href="terms-cyprus-explore.html" class="btn">Условия использования</a>
@@ -242,9 +194,12 @@
   <!-- ============ ENGLISH ============ -->
   <div data-lang="en">
 
-    <div class="coming-soon-banner">
-      <div class="badge">App Store</div><br>
-      Cyprus Explore is now available on the App Store. Google Play is coming soon.
+    <div class="store-banner">
+      <strong>Cyprus Explore is now available on Google Play</strong>
+      <div class="btn-group">
+        <a href="https://play.google.com/store/apps/details?id=com.moreman32.cyprusexplore" class="btn" target="_blank" rel="noopener"><i class="fab fa-google-play" aria-hidden="true"></i> Google Play</a>
+        <a href="https://apps.apple.com/ru/app/cyprus-explore/id6778148788" class="btn" target="_blank" rel="noopener"><i class="fab fa-apple" aria-hidden="true"></i> App Store</a>
+      </div>
     </div>
 
     <p style="text-align:center; color:#ffa500; margin-top:0;">Your personal guide to Cyprus</p>
@@ -265,12 +220,7 @@
       <li><strong>Achievements &amp; Leaderboard</strong> — earn achievements for activity and compete with other travellers.</li>
     </ul>
 
-    <p>Works without registration. Supports login via Email, Google, and Apple. Now available for iOS, coming soon for Android.</p>
-
-    <div class="btn-group">
-      <a href="https://apps.apple.com/ru/app/cyprus-explore/id6778148788" class="btn" target="_blank" rel="noopener"><i class="fab fa-apple"></i> App Store</a>
-      <span class="btn-disabled en-label"><i class="fab fa-google-play"></i> Google Play</span>
-    </div>
+    <p>Works without registration. Supports login via Email, Google, and Apple. Available on Android and iOS.</p>
 
     <div class="btn-group">
       <a href="terms-cyprus-explore.html" class="btn">Terms of Use</a>
