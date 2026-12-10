@@ -72,11 +72,9 @@ section + section {
 }
 
 .pc-screenshots {
-  grid-column: 1 / -1;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
-  padding: 0 15px 15px;
 }
 
 .pc-screenshots img {

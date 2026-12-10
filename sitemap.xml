@@ -18,6 +18,18 @@
     <priority>1.0</priority>
   </url>
 
+  <!-- Kark and the Totem Path -->
+  <url>
+    <loc>https://moreman.games/kark.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/kark.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/kark.html"/>
+  </url>
+  <url>
+    <loc>https://moreman.games/en/kark.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/kark.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/kark.html"/>
+  </url>
+
   <!-- Bukvoplet -->
   <url>
     <loc>https://moreman.games/bukvoplet.html</loc>
