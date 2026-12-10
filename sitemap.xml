@@ -105,30 +105,6 @@
     <priority>0.5</priority>
   </url>
 
-  <!-- Next Stop: Color! -->
-  <url>
-    <loc>https://moreman.games/nextstopcolor.html</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/nextstopcolor.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/nextstopcolor.html"/>
-    <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://moreman.games/en/nextstopcolor.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://moreman.games/privacy-nextstopcolor.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://moreman.games/terms-nextstopcolor.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
   <!-- Explore Cyprus -->
   <url>
     <loc>https://moreman.games/cyprus-explore.html</loc>
