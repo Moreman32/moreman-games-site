@@ -71,6 +71,21 @@ section + section {
   align-self: center;
 }
 
+.pc-screenshots {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0 15px 15px;
+}
+
+.pc-screenshots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
 .platform {
   margin: 6px 0 0;
   color: #b6e0e0;
@@ -239,7 +254,8 @@ footer a {
 }
 
 @media (max-width: 600px) {
-  .game.pc-game {
+  .game.pc-game,
+  .pc-screenshots {
     grid-template-columns: 1fr;
   }
 
