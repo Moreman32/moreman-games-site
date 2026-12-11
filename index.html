@@ -13,11 +13,11 @@
   <meta property="og:title" content="Moreman Games — игры для ПК и смартфонов">
   <meta property="og:description" content="Kark and the Totem Path для ПК, мобильные игры TileShift и Буквоплёт и путеводитель Cyprus Explore.">
   <meta property="og:url" content="https://moreman.games/">
-  <meta property="og:image" content="https://moreman.games/images/kark-share.jpg">
+  <meta property="og:image" content="https://moreman.games/images/studio-share.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/images/favicon.png?v=3">
   <link rel="preload" href="/assets/fonts/manrope.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="/assets/css/catalog.css?v=identity1">
+  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio4">
   <meta name="theme-color" content="#0c0c16">
   <script type="application/ld+json">
 {
@@ -32,16 +32,25 @@
   ]
 }
   </script>
+<script>
+    try {
+      const language = localStorage.getItem('moreman-language');
+      if (location.pathname === '/' && !location.hash && !document.referrer.startsWith(location.origin + '/') &&
+        (language === 'en' || (!language && navigator.language.toLowerCase().startsWith('en')))) {
+        location.replace('/en/' + location.search);
+      }
+    } catch {}
+  </script><script defer src="/assets/js/studio.js?v=4"></script>
 </head>
-<body class="home">
-  <header id="top">
+<body id="top" class="home">
+  <header>
     <div class="wrap top">
-      <a class="brand" href="/"><span><img src="/images/businka-112.png?v=3" alt="" width="44" height="44"></span>Moreman <b>Games</b></a>
+      <div class="brand-group"><button class="mascot" type="button" aria-label="Подмигнуть Бусинке"><img src="/images/businka-112.png?v=3" alt="" width="44" height="44"><span class="eyes"></span><span class="paws" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button><a class="brand" href="/">Moreman <b>Games</b></a></div>
       <nav aria-label="Основное меню">
         <a href="/#pc"><span class="long-label">Игры для ПК</span><span class="short-label">ПК</span></a>
         <a href="/#mobile">Мобильные</a>
-        <a href="/#journal">Дневник</a>
-        <a href="/#studio"><span class="long-label">О студии</span><span class="short-label">Студия</span></a>
+        <a href="/news.html">Дневник</a>
+        <a href="/studio.html"><span class="long-label">О студии</span><span class="short-label">Студия</span></a>
         <a href="#contact">Контакты</a>
       </nav>
       <div class="languages" role="group" aria-label="Язык">
@@ -52,6 +61,7 @@
   </header>
   <main>
     <section id="pc" class="hero">
+      <video class="scene" aria-hidden="true" muted playsinline preload="none" data-src="/assets/video/kark.webm"></video>
       <div class="embers" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="wrap">
         <div class="hero-copy">
@@ -59,11 +69,12 @@
           <h1>Kark <em>and the</em> <br>Totem Path</h1>
           <p>Разбивайте цепочки рунических шаров и открывайте тайны семи земель. Ваш проводник — язвительный ворон Карк.</p>
           <div class="actions">
-            <a class="button primary" href="https://store.steampowered.com/app/5203310/Kark_and_the_Totem_Path/?utm_source=moreman.games&amp;utm_medium=website&amp;utm_campaign=kark_wishlist&amp;utm_content=home_ru" target="_blank" rel="noopener"><i class="fa-brands fa-steam" aria-hidden="true"></i> В желаемое в Steam</a>
+            <a class="button primary" data-store="steam" data-product="kark" data-placement="index" href="https://store.steampowered.com/app/5203310/Kark_and_the_Totem_Path/?utm_source=moreman.games&amp;utm_medium=website&amp;utm_campaign=kark_wishlist&amp;utm_content=home_ru" target="_blank" rel="noopener"><i class="fa-brands fa-steam" aria-hidden="true"></i> В желаемое в Steam</a>
             <a class="button secondary" href="kark.html">Об игре →</a>
           </div>
         </div>
       </div>
+      <div class="wrap hero-bar"><a href="#mobile"><span>↓</span>Другие проекты</a><button type="button" class="movie-toggle" hidden>▶︎ Геймплей</button></div>
     </section>
     <section class="wrap block" id="mobile">
       <h2>Мобильные игры и приложения</h2>
@@ -74,8 +85,8 @@
             <h3>TileShift: Businka Mahjong</h3>
             <p>Ищите пары тайлов вместе с кошкой Бусинкой на 800+ уровнях, созданных вручную.</p>
             <a class="more" href="tileshift.html">Подробнее <span>→</span></a>
-            <div class="stores"><a class="button store" href="https://play.google.com/store/apps/details?id=com.MoremanGames.Tileshift" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a>
-            <a class="button store" href="https://apps.apple.com/cy/app/tileshift-businka-mahjong/id6759796590" target="_blank" rel="noopener"><i class="fa-brands fa-apple" aria-hidden="true"></i> App Store</a></div>
+            <div class="stores"><a class="button store" data-store="google_play" data-product="tileshift" data-placement="index" href="https://play.google.com/store/apps/details?id=com.MoremanGames.Tileshift&amp;referrer=utm_source%3Dmoreman.games%26utm_medium%3Dwebsite%26utm_campaign%3Dtileshift%26utm_content%3Dindex_ru" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a>
+            <a class="button store" data-store="app_store" data-product="tileshift" data-placement="index" href="https://apps.apple.com/cy/app/tileshift-businka-mahjong/id6759796590" target="_blank" rel="noopener"><i class="fa-brands fa-apple" aria-hidden="true"></i> App Store</a></div>
           </div>
         </article>
         <article class="card bukvoplet">
@@ -84,7 +95,7 @@
             <h3>Буквоплёт</h3>
             <p>Соединяйте буквы, находите слова и открывайте коллекцию из 250 фактов с иллюстрациями.</p>
             <a class="more" href="bukvoplet.html">Подробнее <span>→</span></a>
-            <div class="stores"><a class="button store" href="https://play.google.com/store/apps/details?id=com.MoremanGames.Bukvoplet" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a></div>
+            <div class="stores"><a class="button store" data-store="google_play" data-product="bukvoplet" data-placement="index" href="https://play.google.com/store/apps/details?id=com.MoremanGames.Bukvoplet&amp;referrer=utm_source%3Dmoreman.games%26utm_medium%3Dwebsite%26utm_campaign%3Dbukvoplet%26utm_content%3Dindex_ru" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a></div>
           </div>
         </article>
         <article class="card cyprus-explore">
@@ -93,8 +104,8 @@
             <h3>Cyprus Explore</h3>
             <p>Выберите пляж, узнайте температуру воды и проложите маршрут к достопримечательностям Кипра.</p>
             <a class="more" href="cyprus-explore.html">Подробнее <span>→</span></a>
-            <div class="stores"><a class="button store" href="https://play.google.com/store/apps/details?id=com.moreman32.cyprusexplore" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a>
-            <a class="button store" href="https://apps.apple.com/cy/app/cyprus-explore/id6778148788" target="_blank" rel="noopener"><i class="fa-brands fa-apple" aria-hidden="true"></i> App Store</a></div>
+            <div class="stores"><a class="button store" data-store="google_play" data-product="cyprus-explore" data-placement="index" href="https://play.google.com/store/apps/details?id=com.moreman32.cyprusexplore&amp;referrer=utm_source%3Dmoreman.games%26utm_medium%3Dwebsite%26utm_campaign%3Dcyprus-explore%26utm_content%3Dindex_ru" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a>
+            <a class="button store" data-store="app_store" data-product="cyprus-explore" data-placement="index" href="https://apps.apple.com/cy/app/cyprus-explore/id6778148788" target="_blank" rel="noopener"><i class="fa-brands fa-apple" aria-hidden="true"></i> App Store</a></div>
           </div>
         </article>
       </div>
@@ -109,7 +120,7 @@
         <div>
           <p>Представьте две пары синих шаров, а между ними — два красных. Добавьте к красным третий, и они исчезнут. Синие сомкнутся и тоже пропадут. Один выстрел, две комбинации.</p>
           <p>В этом и есть хитрость Kark. Пока цепочка движется, попробуйте заметить, какие шары окажутся рядом после вашего хода.</p>
-          <a class="more" href="kark.html#trailer">Смотреть трейлер →</a>
+          <a class="more" href="kark-combos.html">Разбор хода →</a>
         </div>
       </article>
       <article>
@@ -119,7 +130,7 @@
         </div>
         <div>
           <p>В Буквоплёте каждое найденное слово приближает вас к новой иллюстрации. Всего в коллекции 250 интересных фактов.</p>
-          <a class="more" href="bukvoplet.html">Об игре →</a>
+          <a class="more" href="bukvoplet-release.html">О релизе →</a>
         </div>
       </article>
     </section>
@@ -131,7 +142,7 @@
       <div>
         <p>Мы создаём игры для ПК и смартфонов. В TileShift кошка Бусинка помогает искать пары тайлов, а в Kark and the Totem Path ворон Карк ведёт игрока через семь земель стихий.</p>
         <p>Ещё мы сделали Cyprus Explore — путеводитель по пляжам и достопримечательностям Кипра.</p>
-        <a class="more" href="press.html">Материалы для прессы →</a>
+        <a class="more" href="/studio.html">История студии →</a><br><a class="more" href="press.html">Материалы для прессы →</a>
       </div>
     </section>
   </main>
@@ -143,8 +154,8 @@
         <a class="mail" href="mailto:support@moreman.games">support@moreman.games</a>
       </div>
       <div class="foot-links">
-        <a href="/#journal">Дневник</a>
-        <a href="/#studio"><span class="long-label">О студии</span><span class="short-label">Студия</span></a>
+        <a href="/news.html">Дневник</a>
+        <a href="/studio.html"><span class="long-label">О студии</span><span class="short-label">Студия</span></a>
         <a href="/press.html">Для прессы</a>
         <a href="https://t.me/moreman_games"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram</a>
       </div>

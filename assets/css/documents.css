@@ -25,3 +25,18 @@ body .container .btn:hover { background: #ffe19e; transform: none; }
   body .container { padding: 18px; }
   body .container .btn { max-width: 100%; margin-inline: 0; box-sizing: border-box; }
 }
+@font-face { font-family:Manrope; src:url('/assets/fonts/manrope.woff') format('woff'); font-display:swap; font-weight:200 800; }
+body { margin:0; font:16px/1.7 Manrope,sans-serif; }
+.doc-top { display:flex; justify-content:space-between; align-items:center; gap:5px; background:#10101bed; border-bottom:1px solid #ffffff20; padding:14px 5%; position:sticky; top:0; z-index:100; backdrop-filter:blur(16px); }
+.doc-top > a { display:flex; align-items:center; gap:6px; color:#fffaf0; text-decoration:none; font-weight:800; font-size:clamp(.95rem,3vw,1.3rem); }
+.doc-top img { width:36px; margin:0; }
+.doc-top b { color:#ffcd72; }
+.doc-top .lang-switch { display:flex; position:static; transform:none; padding:3px; margin:0; background:#ffffff0a; gap:3px; border-radius:12px; }
+.doc-top .lang-btn { background:transparent; color:#fff; font:700 .8rem Manrope,sans-serif; padding:8px; border:0; border-radius:8px; text-decoration:none; }
+body .overlay { padding-top:32px; }
+body .container { box-sizing:border-box; width:100%; max-width:860px; line-height:1.75; }
+body .container h1 { text-align:left; }
+body .container .btn-group { display:flex; flex-wrap:wrap; gap:10px; }
+body .container .btn { margin:0; white-space:normal; }
+body .container .note { background:#ffcd7210; border-left:3px solid #ffcd72; color:#fffaf0; }
+html[lang=ru] [data-lang=ru],html[lang=en] [data-lang=en] {display:block;}

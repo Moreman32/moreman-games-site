@@ -13,11 +13,11 @@
   <meta property="og:title" content="Moreman Games — PC and mobile games">
   <meta property="og:description" content="Discover Kark and the Totem Path for PC, TileShift, Bukvoplet and Cyprus Explore for mobile.">
   <meta property="og:url" content="https://moreman.games/en/">
-  <meta property="og:image" content="https://moreman.games/images/kark-share.jpg">
+  <meta property="og:image" content="https://moreman.games/images/studio-share.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/images/favicon.png?v=3">
   <link rel="preload" href="/assets/fonts/manrope.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="/assets/css/catalog.css?v=identity1">
+  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio4">
   <meta name="theme-color" content="#0c0c16">
   <script type="application/ld+json">
 {
@@ -32,16 +32,17 @@
   ]
 }
   </script>
+<script defer src="/assets/js/studio.js?v=4"></script>
 </head>
-<body class="home">
-  <header id="top">
+<body id="top" class="home">
+  <header>
     <div class="wrap top">
-      <a class="brand" href="/en/"><span><img src="/images/businka-112.png?v=3" alt="" width="44" height="44"></span>Moreman <b>Games</b></a>
+      <div class="brand-group"><button class="mascot" type="button" aria-label="Wink at Businka"><img src="/images/businka-112.png?v=3" alt="" width="44" height="44"><span class="eyes"></span><span class="paws" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button><a class="brand" href="/en/">Moreman <b>Games</b></a></div>
       <nav aria-label="Main navigation">
         <a href="/en/#pc">PC games</a>
         <a href="/en/#mobile">Mobile</a>
-        <a href="/en/#journal">Journal</a>
-        <a href="/en/#studio">Studio</a>
+        <a href="/en/news.html">Journal</a>
+        <a href="/en/studio.html">Studio</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="languages" role="group" aria-label="Language">
@@ -52,6 +53,7 @@
   </header>
   <main>
     <section id="pc" class="hero">
+      <video class="scene" aria-hidden="true" muted playsinline preload="none" data-src="/assets/video/kark.webm"></video>
       <div class="embers" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="wrap">
         <div class="hero-copy">
@@ -59,11 +61,12 @@
           <h1>Kark <em>and the</em> <br>Totem Path</h1>
           <p>Break chains of rune-marked orbs and uncover the secrets of seven lands with Kark, a raven with a sharp tongue.</p>
           <div class="actions">
-            <a class="button primary" href="https://store.steampowered.com/app/5203310/Kark_and_the_Totem_Path/?utm_source=moreman.games&amp;utm_medium=website&amp;utm_campaign=kark_wishlist&amp;utm_content=home_en" target="_blank" rel="noopener"><i class="fa-brands fa-steam" aria-hidden="true"></i> Wishlist on Steam</a>
+            <a class="button primary" data-store="steam" data-product="kark" data-placement="index" href="https://store.steampowered.com/app/5203310/Kark_and_the_Totem_Path/?utm_source=moreman.games&amp;utm_medium=website&amp;utm_campaign=kark_wishlist&amp;utm_content=home_en" target="_blank" rel="noopener"><i class="fa-brands fa-steam" aria-hidden="true"></i> Wishlist on Steam</a>
             <a class="button secondary" href="kark.html">About the game →</a>
           </div>
         </div>
       </div>
+      <div class="wrap hero-bar"><a href="#mobile"><span>↓</span>More projects</a><button type="button" class="movie-toggle" hidden>▶︎ Gameplay</button></div>
     </section>
     <section class="wrap block" id="mobile">
       <h2>Mobile games and apps</h2>
@@ -74,8 +77,8 @@
             <h3>TileShift: Businka Mahjong</h3>
             <p>Match tiles with Businka the cat across 800+ handcrafted levels.</p>
             <a class="more" href="tileshift.html">Learn more <span>→</span></a>
-            <div class="stores"><a class="button store" href="https://play.google.com/store/apps/details?id=com.MoremanGames.Tileshift" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a>
-            <a class="button store" href="https://apps.apple.com/cy/app/tileshift-businka-mahjong/id6759796590" target="_blank" rel="noopener"><i class="fa-brands fa-apple" aria-hidden="true"></i> App Store</a></div>
+            <div class="stores"><a class="button store" data-store="google_play" data-product="tileshift" data-placement="index" href="https://play.google.com/store/apps/details?id=com.MoremanGames.Tileshift&amp;referrer=utm_source%3Dmoreman.games%26utm_medium%3Dwebsite%26utm_campaign%3Dtileshift%26utm_content%3Dindex_en" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a>
+            <a class="button store" data-store="app_store" data-product="tileshift" data-placement="index" href="https://apps.apple.com/cy/app/tileshift-businka-mahjong/id6759796590" target="_blank" rel="noopener"><i class="fa-brands fa-apple" aria-hidden="true"></i> App Store</a></div>
           </div>
         </article>
         <article class="card bukvoplet">
@@ -84,7 +87,7 @@
             <h3>Bukvoplet</h3>
             <p>Connect letters, discover hidden words and collect 250 illustrated facts.</p>
             <a class="more" href="bukvoplet.html">Learn more <span>→</span></a>
-            <div class="stores"><a class="button store" href="https://play.google.com/store/apps/details?id=com.MoremanGames.Bukvoplet" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a></div>
+            <div class="stores"><a class="button store" data-store="google_play" data-product="bukvoplet" data-placement="index" href="https://play.google.com/store/apps/details?id=com.MoremanGames.Bukvoplet&amp;referrer=utm_source%3Dmoreman.games%26utm_medium%3Dwebsite%26utm_campaign%3Dbukvoplet%26utm_content%3Dindex_en" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a></div>
           </div>
         </article>
         <article class="card cyprus-explore">
@@ -93,8 +96,8 @@
             <h3>Cyprus Explore</h3>
             <p>Find a beach, check the water temperature and plan a route to the sights of Cyprus.</p>
             <a class="more" href="cyprus-explore.html">Learn more <span>→</span></a>
-            <div class="stores"><a class="button store" href="https://play.google.com/store/apps/details?id=com.moreman32.cyprusexplore" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a>
-            <a class="button store" href="https://apps.apple.com/cy/app/cyprus-explore/id6778148788" target="_blank" rel="noopener"><i class="fa-brands fa-apple" aria-hidden="true"></i> App Store</a></div>
+            <div class="stores"><a class="button store" data-store="google_play" data-product="cyprus-explore" data-placement="index" href="https://play.google.com/store/apps/details?id=com.moreman32.cyprusexplore&amp;referrer=utm_source%3Dmoreman.games%26utm_medium%3Dwebsite%26utm_campaign%3Dcyprus-explore%26utm_content%3Dindex_en" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a>
+            <a class="button store" data-store="app_store" data-product="cyprus-explore" data-placement="index" href="https://apps.apple.com/cy/app/cyprus-explore/id6778148788" target="_blank" rel="noopener"><i class="fa-brands fa-apple" aria-hidden="true"></i> App Store</a></div>
           </div>
         </article>
       </div>
@@ -109,7 +112,7 @@
         <div>
           <p>Imagine two pairs of blue marbles with two red ones in between. Shoot a third red into the gap. The reds disappear, the blues meet and they vanish too. One shot, two matches.</p>
           <p>That’s the trick to Kark. As the chain moves, look for the marbles that will become neighbours after your shot.</p>
-          <a class="more" href="kark.html#trailer">Watch the trailer →</a>
+          <a class="more" href="kark-combos.html">Read the guide →</a>
         </div>
       </article>
       <article>
@@ -119,7 +122,7 @@
         </div>
         <div>
           <p>In Bukvoplet, each word brings you closer to unlocking another illustration. There are 250 facts to collect.</p>
-          <a class="more" href="bukvoplet.html">Explore the game →</a>
+          <a class="more" href="bukvoplet-release.html">Release notes →</a>
         </div>
       </article>
     </section>
@@ -131,7 +134,7 @@
       <div>
         <p>We make games for PC and mobile. In TileShift, Businka the cat joins you for a quiet tile puzzle. In Kark and the Totem Path, a sharp-tongued raven guides you through seven elemental lands.</p>
         <p>We also built Cyprus Explore, a guide to the beaches and landmarks of Cyprus.</p>
-        <a class="more" href="press.html">Press materials →</a>
+        <a class="more" href="/en/studio.html">Our story →</a><br><a class="more" href="press.html">Press materials →</a>
       </div>
     </section>
   </main>
@@ -143,8 +146,8 @@
         <a class="mail" href="mailto:support@moreman.games">support@moreman.games</a>
       </div>
       <div class="foot-links">
-        <a href="/en/#journal">Journal</a>
-        <a href="/en/#studio">Studio</a>
+        <a href="/en/news.html">Journal</a>
+        <a href="/en/studio.html">Studio</a>
         <a href="/en/press.html">Press</a>
         <a href="https://t.me/moreman_games"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram</a>
       </div>

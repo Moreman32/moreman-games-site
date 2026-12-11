@@ -17,19 +17,20 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/images/favicon.png?v=3">
   <link rel="preload" href="/assets/fonts/manrope.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="/assets/css/catalog.css?v=identity1">
+  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio4">
   <meta name="theme-color" content="#0c0c16">
   <script defer src="/assets/js/gallery.js"></script>
-</head>
-<body class="kark">
-  <header id="top">
+<script defer src="/assets/js/studio.js?v=4"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Kark and the Totem Path", "url": "https://moreman.games/en/kark.html", "inLanguage": "en", "operatingSystem": "Windows", "publisher": {"@type": "Organization", "name": "Moreman Games"}, "image": "https://moreman.games/images/kark-share.jpg"}</script></head>
+<body id="top" class="kark">
+  <header>
     <div class="wrap top">
-      <a class="brand" href="/en/"><span><img src="/images/businka-112.png?v=3" alt="" width="44" height="44"></span>Moreman <b>Games</b></a>
+      <div class="brand-group"><button class="mascot" type="button" aria-label="Wink at Businka"><img src="/images/businka-112.png?v=3" alt="" width="44" height="44"><span class="eyes"></span><span class="paws" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button><a class="brand" href="/en/">Moreman <b>Games</b></a></div>
       <nav aria-label="Main navigation">
         <a href="/en/#pc">PC games</a>
         <a href="/en/#mobile">Mobile</a>
-        <a href="/en/#journal">Journal</a>
-        <a href="/en/#studio">Studio</a>
+        <a href="/en/news.html">Journal</a>
+        <a href="/en/studio.html">Studio</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="languages" role="group" aria-label="Language">
@@ -47,14 +48,14 @@
           <h1>Kark <em>and the</em> <br>Totem Path</h1>
           <p>Fire a marble into a moving chain. Match three of the same colour to clear them, then line up your next shot for a cascade of combos.</p>
           <div class="actions">
-            <a class="button primary" href="https://store.steampowered.com/app/5203310/Kark_and_the_Totem_Path/?utm_source=moreman.games&amp;utm_medium=website&amp;utm_campaign=kark_wishlist&amp;utm_content=game_en" target="_blank" rel="noopener"><i class="fa-brands fa-steam" aria-hidden="true"></i> Wishlist on Steam</a>
+            <a class="button primary" data-store="steam" data-product="kark" data-placement="kark" href="https://store.steampowered.com/app/5203310/Kark_and_the_Totem_Path/?utm_source=moreman.games&amp;utm_medium=website&amp;utm_campaign=kark_wishlist&amp;utm_content=game_en" target="_blank" rel="noopener"><i class="fa-brands fa-steam" aria-hidden="true"></i> Wishlist on Steam</a>
             <a class="button secondary" href="#trailer">Trailer ↓</a>
           </div>
         </div>
       </div>
     </section>
     <section class="wrap trailer" id="trailer">
-      <a class="poster" href="https://store.steampowered.com/app/5203310/Kark_and_the_Totem_Path/?utm_source=moreman.games&amp;utm_medium=website&amp;utm_campaign=kark_wishlist&amp;utm_content=trailer_en#game_highlights" target="_blank" rel="noopener"><img src="/images/kark-trailer.webp" alt="" width="600" height="337" loading="lazy"><span>▶︎ &nbsp;Watch trailer on Steam</span></a>
+      <a class="poster" data-store="steam" data-product="kark" data-placement="trailer" href="https://store.steampowered.com/app/5203310/Kark_and_the_Totem_Path/?utm_source=moreman.games&amp;utm_medium=website&amp;utm_campaign=kark_wishlist&amp;utm_content=trailer_en#game_highlights" target="_blank" rel="noopener"><img src="/images/kark-trailer.webp" alt="" width="600" height="337" loading="lazy"><span>▶︎ &nbsp;Watch trailer on Steam</span></a>
       <div>
         <h2>Seven lands, one secret</h2>
         <p>The path connecting seven lands has been broken. Return its signs to the guardians and find out whose name vanished from the chronicle. Kark knows more than he lets on.</p>
@@ -99,7 +100,7 @@
       </div>
       <a class="button secondary" href="/kark-press-kit.zip" download>Download press kit <small>ZIP · 3 MB</small> ↓</a>
     </section>
-  </main>
+  <section class="wrap faq"><h2>Frequently asked questions</h2><details><summary>Which platforms are supported?</summary><p>Windows.</p></details><details><summary>Can I buy the game yet?</summary><p>The game is coming soon. Wishlist it on Steam for release updates.</p></details><details><summary>Minimum requirements</summary><p>Windows 10 64-bit, dual-core 64-bit CPU, 2 GB RAM, Intel HD Graphics 510 or equivalent with Vulkan 1.0 or DirectX 12, 1 GB storage, 1280 × 720 display and DirectX-compatible audio.</p></details><details><summary>Recommended requirements</summary><p>Windows 10 or 11 64-bit, Intel Core i3-6100 or AMD FX-6300, 4 GB RAM, Intel HD Graphics 530 or equivalent, DirectX 12, 1 GB storage and a 1920 × 1080 display.</p></details></section></main>
   <footer id="contact">
     <div class="wrap foot-grid">
       <div>
@@ -108,8 +109,8 @@
         <a class="mail" href="mailto:support@moreman.games">support@moreman.games</a>
       </div>
       <div class="foot-links">
-        <a href="/en/#journal">Journal</a>
-        <a href="/en/#studio">Studio</a>
+        <a href="/en/news.html">Journal</a>
+        <a href="/en/studio.html">Studio</a>
         <a href="/en/press.html">Press</a>
         <a href="https://t.me/moreman_games"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram</a>
       </div>

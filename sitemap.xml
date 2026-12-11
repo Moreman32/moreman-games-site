@@ -187,4 +187,12 @@
     <priority>0.5</priority>
   </url>
 
+  <url><loc>https://moreman.games/studio.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/studio.html"/><xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/studio.html"/></url>
+  <url><loc>https://moreman.games/en/studio.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/studio.html"/><xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/studio.html"/></url>
+  <url><loc>https://moreman.games/news.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/news.html"/><xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/news.html"/></url>
+  <url><loc>https://moreman.games/en/news.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/news.html"/><xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/news.html"/></url>
+  <url><loc>https://moreman.games/kark-combos.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/kark-combos.html"/><xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/kark-combos.html"/></url>
+  <url><loc>https://moreman.games/en/kark-combos.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/kark-combos.html"/><xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/kark-combos.html"/></url>
+  <url><loc>https://moreman.games/bukvoplet-release.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/bukvoplet-release.html"/><xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/bukvoplet-release.html"/></url>
+  <url><loc>https://moreman.games/en/bukvoplet-release.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/bukvoplet-release.html"/><xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/bukvoplet-release.html"/></url>
 </urlset>
