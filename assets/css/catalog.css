@@ -73,7 +73,7 @@ section + section {
 
 .pc-screenshots {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
 }
 
@@ -252,8 +252,7 @@ footer a {
 }
 
 @media (max-width: 600px) {
-  .game.pc-game,
-  .pc-screenshots {
+  .game.pc-game {
     grid-template-columns: 1fr;
   }
 
@@ -292,3 +291,127 @@ footer a {
 }
 .lang-btn:hover { background: rgba(255,255,255,0.2); }
 .lang-btn.active { background: #00ffff; color: #000; }
+
+.kark-page .overlay {
+  background: radial-gradient(ellipse at top, #30254fdf, #090c19fa 75%);
+}
+
+.kark-page .container {
+  background: #101323ed;
+  border: 1px solid #ffffff1a;
+}
+
+.kark-page h1 {
+  margin: 22px 0;
+  font-size: clamp(1.7rem, 5vw, 2.8rem);
+  text-wrap: balance;
+}
+
+.kark-page h2 {
+  margin-top: 32px;
+  color: #ffce75;
+}
+
+.kark-page .game {
+  animation: none;
+  opacity: 1;
+  transform: none;
+}
+
+.back-link {
+  color: #a9e8ee;
+  text-underline-offset: 4px;
+}
+
+.pc-screenshots a {
+  cursor: zoom-in;
+  border-radius: 8px;
+  overflow: hidden;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 1px #ffffff20;
+}
+
+.pc-screenshots a:hover,
+.pc-screenshots a:focus-visible {
+  outline: 2px solid #ffce75;
+}
+
+html:has(#viewer[open]) {
+  overflow: hidden;
+}
+
+#viewer {
+  background: transparent;
+  color: white;
+  padding: 0;
+  border: 0;
+  max-width: 98vw;
+  max-height: 100dvh;
+}
+
+#viewer::backdrop {
+  background: rgb(3 5 13 / 95%);
+}
+
+#viewer img {
+  display: block;
+  width: min(96vw, 1920px);
+  height: auto;
+  max-height: calc(100dvh - 84px);
+  object-fit: contain;
+  touch-action: pan-y pinch-zoom;
+}
+
+.viewer-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+}
+
+.viewer-controls output {
+  min-width: 54px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.viewer-controls button {
+  width: 44px;
+  height: 44px;
+  border: 1px solid #ffffff45;
+  border-radius: 50%;
+  background: #20273a;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.viewer-controls button:hover,
+.viewer-controls button:focus-visible {
+  background: #384562;
+}
+
+.viewer-controls .close {
+  margin-left: 12px;
+}
+
+@media (max-width: 720px) {
+  .pc-screenshots {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pc-screenshots a:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .kark-page .overlay {
+    padding: 48px 10px 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kark-page .container {
+    animation: none;
+  }
+}

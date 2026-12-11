@@ -11,14 +11,16 @@
   <link rel="icon" href="/images/favicon.png" type="image/png">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="/assets/css/catalog.css">
+  <script defer src="/assets/js/kark-gallery.js"></script>
 </head>
-<body>
+<body class="kark-page">
   <div class="lang-switch">
     <a href="/kark.html" class="lang-btn active">RU</a>
     <a href="/en/kark.html" class="lang-btn">EN</a>
   </div>
   <main class="overlay">
     <div class="container">
+      <a class="back-link" href="/#pc">← Все игры и приложения</a>
       <h1>Kark and the Totem Path</h1>
       <div class="game pc-game">
         <img class="pc-cover" src="/images/kark-steam-cover.webp" width="616" height="353" alt="">
@@ -33,15 +35,48 @@
       <section aria-labelledby="screenshots-heading">
         <h2 id="screenshots-heading">Скриншоты</h2>
         <div class="pc-screenshots">
-          <img src="/images/kark-gameplay.webp" width="600" height="338" loading="lazy" alt="Рунические шары на уровне среди лавы">
-          <img src="/images/kark-story.webp" width="600" height="338" loading="lazy" alt="Ворон Карк в сюжетной сцене">
+          <a href="/images/kark-full-1.webp">
+            <img src="/images/kark-gameplay.webp" width="600" height="338" loading="lazy" alt="Рунические шары среди лавы">
+          </a>
+          <a href="/images/kark-full-2.webp">
+            <img src="/images/kark-story.webp" width="600" height="338" loading="lazy" alt="Ворон Карк в прологе">
+          </a>
+          <a href="/images/kark-full-3.webp">
+            <img src="/images/kark-3.webp" width="600" height="338" loading="lazy" alt="Цепочка шаров над подземным озером">
+          </a>
+          <a href="/images/kark-full-4.webp">
+            <img src="/images/kark-4.webp" width="600" height="338" loading="lazy" alt="Две петли на вулканической арене">
+          </a>
+          <a href="/images/kark-full-5.webp">
+            <img src="/images/kark-5.webp" width="600" height="338" loading="lazy" alt="Прицеливание на фоне грозовых облаков">
+          </a>
+          <a href="/images/kark-full-6.webp">
+            <img src="/images/kark-6.webp" width="600" height="338" loading="lazy" alt="Извилистая дорожка в ледяной пещере">
+          </a>
+          <a href="/images/kark-full-7.webp">
+            <img src="/images/kark-7.webp" width="600" height="338" loading="lazy" alt="Длинная цепочка вдоль лавового потока">
+          </a>
+          <a href="/images/kark-full-8.webp">
+            <img src="/images/kark-8.webp" width="600" height="338" loading="lazy" alt="Спиральная дорожка в подземелье">
+          </a>
+          <a href="/images/kark-full-9.webp">
+            <img src="/images/kark-9.webp" width="600" height="338" loading="lazy" alt="Две цепочки шаров в пустыне">
+          </a>
         </div>
       </section>
       <footer>
-        <a href="/#pc">Все игры и приложения</a>
         <p>© 2026 Moreman Games</p>
       </footer>
     </div>
   </main>
+  <dialog id="viewer" aria-labelledby="screenshots-heading">
+    <img alt="">
+    <div class="viewer-controls">
+      <button class="previous" aria-label="Предыдущий скриншот">←</button>
+      <output aria-live="polite"></output>
+      <button class="next" aria-label="Следующий скриншот">→</button>
+      <button class="close" aria-label="Закрыть" autofocus>×</button>
+    </div>
+  </dialog>
 </body>
 </html>
