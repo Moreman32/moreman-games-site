@@ -1,0 +1,27 @@
+body {
+  background: #0c0c16;
+  color: #e4e3ec;
+  overflow-wrap: anywhere;
+}
+body .overlay { background: linear-gradient(165deg, #201b30, #0c0c16 580px); padding: 58px 14px; }
+body .container { background: #151522; border: 1px solid #ffffff20; box-shadow: none; }
+body .container h1 {
+  background: none;
+  color: #ffe0a5;
+  -webkit-text-fill-color: currentColor;
+  font-size: clamp(1.7rem, 4vw, 2.6rem);
+  line-height: 1.18;
+  text-wrap: balance;
+}
+body .container h2 { color: #ffcd72; }
+body .container a { color: #ffda92; }
+body .container .btn, body .lang-switch .active {
+  border-radius: 8px;
+  background: #ffcd72;
+  color: #201523;
+}
+body .container .btn:hover { background: #ffe19e; transform: none; }
+@media (max-width: 600px) {
+  body .container { padding: 18px; }
+  body .container .btn { max-width: 100%; margin-inline: 0; box-sizing: border-box; }
+}

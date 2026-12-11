@@ -1,4 +1,4 @@
-const gallery = document.querySelector('.pc-screenshots');
+const gallery = document.querySelector('.gallery');
 const shots = [...gallery.querySelectorAll('a')];
 const viewer = document.querySelector('#viewer');
 const photo = viewer.querySelector('img');

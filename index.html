@@ -1,119 +1,95 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <title>Moreman Games — наши игры</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Игры и приложения Moreman Games для ПК и смартфонов: Kark and the Totem Path, TileShift, Буквоплёт и Cyprus Explore.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moreman Games — игры для ПК и смартфонов</title>
+  <meta name="description" content="Kark and the Totem Path для ПК, мобильные игры TileShift и Буквоплёт и путеводитель Cyprus Explore.">
   <link rel="canonical" href="https://moreman.games/">
   <link rel="alternate" hreflang="ru" href="https://moreman.games/">
   <link rel="alternate" hreflang="en" href="https://moreman.games/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Moreman Games">
+  <meta property="og:title" content="Moreman Games — игры для ПК и смартфонов">
+  <meta property="og:description" content="Kark and the Totem Path для ПК, мобильные игры TileShift и Буквоплёт и путеводитель Cyprus Explore.">
+  <meta property="og:url" content="https://moreman.games/">
+  <meta property="og:image" content="https://moreman.games/images/kark-share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/images/favicon.png">
+  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio1">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link rel="icon" href="images/favicon.png" type="image/png">
-  <link rel="stylesheet" href="/assets/css/catalog.css">
 </head>
-<body>
-<div class="lang-switch">
-  <a href="/" class="lang-btn active">RU</a>
-  <a href="/en/" class="lang-btn">EN</a>
-</div>
-
-  <div class="overlay">
-    <div class="container">
-      <img src="/images/logo.png" alt="Логотип Moreman Games" class="logo">
-      <h1>Moreman Games</h1>
-
+<body class="home">
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="/"><span><img src="/images/brand.webp" alt="" width="68" height="68"></span>Moreman <b>Games</b></a>
       <nav>
-        <a href="kark.html">Kark and the Totem Path</a>
-        <a href="tileshift.html">TileShift</a>
-        <a href="bukvoplet.html">Буквоплёт</a>
-        <a href="cyprus-explore.html">Cyprus Explore</a>
+        <a href="/#pc">Игры для ПК</a>
+        <a href="/#mobile">Мобильные</a>
+        <a href="#contact">Контакты</a>
       </nav>
-
-      <section id="pc" aria-labelledby="pc-heading">
-        <h2 id="pc-heading">Игры для ПК</h2>
-        <article class="game pc-game">
-          <img class="pc-cover" src="/images/kark-steam-cover.webp" width="616" height="353" alt="">
-          <div class="game-content">
-            <h3>Kark and the Totem Path</h3>
-            <p class="platform">Windows · Steam · Скоро</p>
-            <p>Стреляйте руническими шарами по движущейся цепочке, собирайте комбо и восстанавливайте Тропу тотемов в семи землях стихий.</p>
-            <div class="game-actions">
-              <a href="kark.html" class="btn details-btn">Подробнее</a>
-              <a href="https://store.steampowered.com/app/5203310/Kark_and_the_Totem_Path/" class="btn" target="_blank" rel="noopener"><i class="fab fa-steam" aria-hidden="true"></i> В желаемое в Steam</a>
-            </div>
-          </div>
-        </article>
-      </section>
-
-      <section id="mobile" aria-labelledby="mobile-heading">
-        <h2 id="mobile-heading">Мобильные игры и приложения</h2>
-
-        <div class="games-grid">
-          <div class="game">
-            <div class="image-wrapper">
-              <img src="images/tileshift-cover.png" alt="TileShift">
-            </div>
-            <div class="game-content">
-              <h3>TileShift: Businka Mahjong</h3>
-              <p>Расслабляющая головоломка на совпадение тайлов: помогай Бусинке проходить уютные уровни, открывай новые испытания и наслаждайся красочной атмосферой 800+ уровней.</p>
-              <div class="game-actions">
-                <a href="tileshift.html" class="btn details-btn">Подробнее</a>
-                <div class="store-links">
-                  <a href="https://play.google.com/store/apps/details?id=com.MoremanGames.Tileshift" class="btn store-btn" target="_blank" rel="noopener"><i class="fab fa-google-play" aria-hidden="true"></i> Google Play</a>
-                  <a href="https://apps.apple.com/cy/app/tileshift-businka-mahjong/id6759796590" class="btn store-btn" target="_blank" rel="noopener"><i class="fab fa-apple" aria-hidden="true"></i> App Store</a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="game">
-            <div class="image-wrapper">
-              <img src="images/bukvoplet-cover.png" alt="Буквоплёт">
-            </div>
-            <div class="game-content">
-              <h3>Буквоплёт</h3>
-              <p>Яркая словесная головоломка: соединяй буквы, открывай слова, проходи тысячи уровней и собирай коллекцию интересных фактов.</p>
-              <div class="game-actions">
-                <a href="bukvoplet.html" class="btn details-btn">Подробнее</a>
-                <div class="store-links">
-                  <a href="https://play.google.com/store/apps/details?id=com.MoremanGames.Bukvoplet" class="btn store-btn" target="_blank" rel="noopener"><i class="fab fa-google-play" aria-hidden="true"></i> Google Play</a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="game">
-            <div class="image-wrapper">
-              <img src="images/cyprus-explore-splash.jpg" alt="Cyprus Explore">
-            </div>
-            <div class="game-content">
-              <h3>Cyprus Explore</h3>
-              <p>Путеводитель по Кипру: 100+ пляжей и 100+ достопримечательностей, интерактивная карта, погода в реальном времени, отзывы и система достижений.</p>
-              <div class="game-actions">
-                <a href="cyprus-explore.html" class="btn details-btn">Подробнее</a>
-                <div class="store-links">
-                  <a href="https://play.google.com/store/apps/details?id=com.moreman32.cyprusexplore" class="btn store-btn" target="_blank" rel="noopener"><i class="fab fa-google-play" aria-hidden="true"></i> Google Play</a>
-                  <a href="https://apps.apple.com/cy/app/cyprus-explore/id6778148788" class="btn store-btn" target="_blank" rel="noopener"><i class="fab fa-apple" aria-hidden="true"></i> App Store</a>
-                </div>
-              </div>
-            </div>
+      <div class="languages">
+        <a lang="ru" href="/" aria-current="page">RU</a>
+        <a lang="en" href="/en/">EN</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="pc" class="hero">
+      <div class="wrap">
+        <div class="hero-copy">
+          <div class="eyebrow"><i class="fa-brands fa-windows" aria-hidden="true"></i> Windows <span></span> Скоро в Steam</div>
+          <h1>Kark <em>and the</em> <br>Totem Path</h1>
+          <p>Собирайте цепочки рунических шаров и восстанавливайте Тропу тотемов в семи землях стихий вместе с вороном Карком.</p>
+          <div class="actions">
+            <a class="button primary" href="https://store.steampowered.com/app/5203310/Kark_and_the_Totem_Path/?utm_source=moreman.games&amp;utm_medium=website&amp;utm_campaign=kark_wishlist&amp;utm_content=home_ru" target="_blank" rel="noopener"><i class="fa-brands fa-steam" aria-hidden="true"></i> В желаемое в Steam</a>
+            <a class="button secondary" href="kark.html">Подробнее →</a>
           </div>
         </div>
-      </section>
-
-      <h2>Контакты</h2>
-      <p>По вопросам сотрудничества:
-        <a href="mailto:support@moreman.games" class="email-link">support@moreman.games</a>
-      </p>
-
-      <footer>
-        <p>
-          <a href="https://t.me/moreman_games" aria-label="Moreman Games в Telegram"><i class="fab fa-telegram" aria-hidden="true"></i></a>
-        </p>
-        <p>© 2026 Moreman Games</p>
-      </footer>
+      </div>
+    </section>
+    <section class="wrap block" id="mobile">
+      <h2>Мобильные игры и приложения</h2>
+      <div class="cards">
+        <article class="card tileshift">
+          <a class="art" href="tileshift.html" aria-label="TileShift: Businka Mahjong"><img src="/images/tileshift.webp" alt="" loading="lazy"></a>
+          <div class="card-copy">
+            <h3>TileShift: Businka Mahjong</h3>
+            <p>Ищите пары тайлов вместе с кошкой Бусинкой на 800+ уровнях, созданных вручную.</p>
+            <a class="more" href="tileshift.html">Подробнее <span>→</span></a>
+            <div class="stores"><a class="button store" href="https://play.google.com/store/apps/details?id=com.MoremanGames.Tileshift" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a>
+            <a class="button store" href="https://apps.apple.com/cy/app/tileshift-businka-mahjong/id6759796590" target="_blank" rel="noopener"><i class="fa-brands fa-apple" aria-hidden="true"></i> App Store</a></div>
+          </div>
+        </article>
+        <article class="card bukvoplet">
+          <a class="art" href="bukvoplet.html" aria-label="Буквоплёт"><img src="/images/bukvoplet.webp" alt="" loading="lazy"></a>
+          <div class="card-copy">
+            <h3>Буквоплёт</h3>
+            <p>Соединяйте буквы, находите слова и открывайте коллекцию из 250 фактов с иллюстрациями.</p>
+            <a class="more" href="bukvoplet.html">Подробнее <span>→</span></a>
+            <div class="stores"><a class="button store" href="https://play.google.com/store/apps/details?id=com.MoremanGames.Bukvoplet" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a></div>
+          </div>
+        </article>
+        <article class="card cyprus-explore">
+          <a class="art" href="cyprus-explore.html" aria-label="Cyprus Explore"><img src="/images/cyprus-explore-splash.jpg" alt="" loading="lazy"></a>
+          <div class="card-copy">
+            <h3>Cyprus Explore</h3>
+            <p>Выберите пляж, узнайте температуру воды и проложите маршрут к достопримечательностям Кипра.</p>
+            <a class="more" href="cyprus-explore.html">Подробнее <span>→</span></a>
+            <div class="stores"><a class="button store" href="https://play.google.com/store/apps/details?id=com.moreman32.cyprusexplore" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a>
+            <a class="button store" href="https://apps.apple.com/cy/app/cyprus-explore/id6778148788" target="_blank" rel="noopener"><i class="fa-brands fa-apple" aria-hidden="true"></i> App Store</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap bottom">
+      <strong>Контакты</strong>
+      <a href="mailto:support@moreman.games">support@moreman.games</a>
+      <a href="https://t.me/moreman_games"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram</a>
+      <small>© 2026 Moreman Games</small>
     </div>
-  </div>
+  </footer>
 </body>
 </html>

@@ -1,165 +1,85 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cyprus Explore — Moreman Games</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Cyprus Explore is a mobile guide to the best beaches and landmarks in Cyprus with maps, weather, reviews, and achievements.">
+  <meta name="description" content="Find a beach, check the water temperature and plan a route to the sights of Cyprus.">
   <link rel="canonical" href="https://moreman.games/en/cyprus-explore.html">
   <link rel="alternate" hreflang="ru" href="https://moreman.games/cyprus-explore.html">
   <link rel="alternate" hreflang="en" href="https://moreman.games/en/cyprus-explore.html">
-  <link rel="alternate" hreflang="x-default" href="https://moreman.games/en/cyprus-explore.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Moreman Games">
+  <meta property="og:title" content="Cyprus Explore — Moreman Games">
+  <meta property="og:description" content="Find a beach, check the water temperature and plan a route to the sights of Cyprus.">
+  <meta property="og:url" content="https://moreman.games/en/cyprus-explore.html">
+  <meta property="og:image" content="https://moreman.games/images/cyprus-explore-splash.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/images/favicon.png">
+  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio1">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link rel="icon" href="/images/favicon.png" type="image/png">
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: url('/images/background.jpg') no-repeat center center fixed;
-      background-size: cover;
-      color: white;
-    }
-
-    .overlay {
-      background-color: rgba(0, 0, 0, 0.6);
-      min-height: 100vh;
-      padding: 40px 20px;
-      box-sizing: border-box;
-    }
-
-    .container {
-      max-width: 800px;
-      margin: 0 auto;
-      background-color: rgba(20, 20, 20, 0.8);
-      padding: 30px;
-      border-radius: 20px;
-      box-shadow: 0 0 15px rgba(0,0,0,0.7);
-    }
-
-    h1 {
-      text-align: center;
-      font-size: 2.5em;
-      background: linear-gradient(to right, #ffd700, #ffa500);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      margin-bottom: 10px;
-    }
-
-    p {
-      line-height: 1.6;
-      font-size: 1.05em;
-      margin-bottom: 18px;
-    }
-
-    ul {
-      line-height: 1.7;
-      margin-bottom: 20px;
-      padding-left: 20px;
-    }
-
-    .btn-group {
-      text-align: center;
-      margin-bottom: 20px;
-    }
-
-    .btn {
-      display: inline-block;
-      margin: 8px 5px;
-      padding: 10px 20px;
-      background-color: #00ffff;
-      color: #000;
-      font-weight: bold;
-      border-radius: 6px;
-      text-decoration: none;
-      transition: background 0.3s, transform 0.3s;
-    }
-
-    .btn:hover {
-      background-color: #00dddd;
-      transform: scale(1.05);
-    }
-
-    .store-banner {
-      background: linear-gradient(135deg, rgba(0,255,255,0.15), rgba(255,215,0,0.1));
-      border: 1px solid rgba(0,255,255,0.5);
-      border-radius: 12px;
-      padding: 14px 20px;
-      text-align: center;
-      margin-bottom: 24px;
-      font-size: 1em;
-    }
-
-    footer {
-      text-align: center;
-      margin-top: 40px;
-      font-size: 0.9em;
-      color: #cccccc;
-    }
-
-    footer a {
-      color: #cccccc;
-      text-decoration: underline;
-    }
-
-    .lang-switch {
-      position: fixed;
-      top: 10px;
-      right: 10px;
-      z-index: 9999;
-      background: rgba(0,0,0,0.5);
-      padding: 4px 6px;
-      border-radius: 8px;
-      backdrop-filter: blur(4px);
-    }
-
-    .lang-btn {
-      color: #fff;
-      text-decoration: none;
-      margin: 0 4px;
-      font-weight: bold;
-      padding: 2px 6px;
-      border-radius: 4px;
-    }
-
-    .lang-btn:hover { background: rgba(255,255,255,0.2); }
-    .lang-btn.active { background: #00ffff; color: #000; }
-
-    @media (max-width: 600px) {
-      .container { padding: 15px; }
-      h1 { font-size: 1.9em; }
-    }
-  </style>
+  <script defer src="/assets/js/gallery.js"></script>
 </head>
-<body>
-
-<div class="lang-switch">
-  <a href="/cyprus-explore.html" class="lang-btn">RU</a>
-  <a href="/en/cyprus-explore.html" class="lang-btn active">EN</a>
-</div>
-
-<div class="overlay">
-<div class="container">
-
-  <div style="text-align:center; margin-bottom:16px;">
-    <img src="/images/cyprus-explore-splash.jpg" alt="Cyprus Explore" style="width:180px; border-radius:28px; box-shadow:0 8px 30px rgba(0,0,0,0.5);">
-  </div>
-  <h1>Cyprus Explore</h1>
-
-  <div class="store-banner">
-    <strong>Cyprus Explore is now available on Google Play</strong>
-    <div class="btn-group">
-      <a href="https://play.google.com/store/apps/details?id=com.moreman32.cyprusexplore" class="btn" target="_blank" rel="noopener"><i class="fab fa-google-play" aria-hidden="true"></i> Google Play</a>
-      <a href="https://apps.apple.com/cy/app/cyprus-explore/id6778148788" class="btn" target="_blank" rel="noopener"><i class="fab fa-apple" aria-hidden="true"></i> App Store</a>
+<body class="cyprus-explore">
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="/en/"><span><img src="/images/brand.webp" alt="" width="68" height="68"></span>Moreman <b>Games</b></a>
+      <nav>
+        <a href="/en/#pc">PC games</a>
+        <a href="/en/#mobile">Mobile</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="languages">
+        <a lang="ru" href="/cyprus-explore.html">RU</a>
+        <a lang="en" href="/en/cyprus-explore.html" aria-current="page">EN</a>
+      </div>
     </div>
-  </div>
-
-  <p style="text-align:center; color:#ffa500; margin-top:0;">Your personal guide to Cyprus</p>
-
-  <p><strong>Cyprus Explore</strong> is a mobile app for discovering the best places in Cyprus. 100+ beaches and 100+ landmarks with detailed cards, an interactive map, real-time weather, and an achievement system. Available in three languages: English, Русский, Ελληνικά.</p>
-
-  <h2 style="color:#ffa500;">Key Features</h2>
-  <ul>
-    <li><strong>Cyprus Beaches</strong> — 100+ beaches with shore type, facilities (sun beds, shower, toilets, food, parking), Blue Flag, water sports, and children's playgrounds.</li>
+  </header>
+  <main>
+    <section class="wrap product">
+      <img class="product-art" src="/images/cyprus-explore-splash.jpg" alt="">
+      <div>
+        <div class="eyebrow">Android · iOS</div>
+        <h1>Cyprus Explore</h1>
+        <p>Find a beach, check the water temperature and plan a route to the sights of Cyprus.</p>
+        <div class="stores"><a class="button store" href="https://play.google.com/store/apps/details?id=com.moreman32.cyprusexplore" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a>
+            <a class="button store" href="https://apps.apple.com/cy/app/cyprus-explore/id6778148788" target="_blank" rel="noopener"><i class="fa-brands fa-apple" aria-hidden="true"></i> App Store</a></div>
+      </div>
+    </section>
+    <section class="wrap block">
+      <h2 id="screenshots-heading">Screenshots</h2>
+      <div class="gallery portrait">
+        <a href="/images/cy-screen-1.webp">
+          <img width="600" height="1297" src="/images/cy-screen-1.webp" loading="lazy" alt="Cyprus Explore · Screenshot 1">
+        </a>
+        <a href="/images/cy-screen-2.webp">
+          <img width="600" height="1297" src="/images/cy-screen-2.webp" loading="lazy" alt="Cyprus Explore · Screenshot 2">
+        </a>
+        <a href="/images/cy-screen-3.webp">
+          <img width="600" height="1297" src="/images/cy-screen-3.webp" loading="lazy" alt="Cyprus Explore · Screenshot 3">
+        </a>
+        <a href="/images/cy-screen-4.webp">
+          <img width="600" height="1297" src="/images/cy-screen-4.webp" loading="lazy" alt="Cyprus Explore · Screenshot 4">
+        </a>
+        <a href="/images/cy-screen-5.webp">
+          <img width="600" height="1297" src="/images/cy-screen-5.webp" loading="lazy" alt="Cyprus Explore · Screenshot 5">
+        </a>
+        <a href="/images/cy-screen-6.webp">
+          <img width="600" height="1297" src="/images/cy-screen-6.webp" loading="lazy" alt="Cyprus Explore · Screenshot 6">
+        </a>
+        <a href="/images/cy-screen-7.webp">
+          <img width="600" height="1297" src="/images/cy-screen-7.webp" loading="lazy" alt="Cyprus Explore · Screenshot 7">
+        </a>
+        <a href="/images/cy-screen-8.webp">
+          <img width="600" height="1297" src="/images/cy-screen-8.webp" loading="lazy" alt="Cyprus Explore · Screenshot 8">
+        </a>
+      </div>
+    </section>
+    <section class="wrap block">
+      <h2>Features</h2>
+      <ul class="features">
+        <li>No account required. Sign in with email, Google or Apple. Available in English, Russian and Greek.</li>
+        <li><strong>Cyprus Beaches</strong> — 100+ beaches with shore type, facilities (sun beds, shower, toilets, food, parking), Blue Flag, water sports, and children's playgrounds.</li>
     <li><strong>Landmarks</strong> — 100+ sites: museums, castles, monasteries, churches, trails, nature parks, villages, viewpoints.</li>
     <li><strong>Smart Filtering</strong> — 20+ parameters: type, city, rating, amenities, Blue Flag, parking, and more.</li>
     <li><strong>Interactive Map</strong> — all places on OpenStreetMap with geolocation and distance to each spot.</li>
@@ -169,23 +89,30 @@
     <li><strong>Reviews &amp; Ratings</strong> — leave reviews for beaches and landmarks.</li>
     <li><strong>Favourites</strong> — save your favourite places for quick access.</li>
     <li><strong>Achievements &amp; Leaderboard</strong> — earn achievements for activity and compete with other travellers.</li>
-  </ul>
-
-  <p>Works without registration. Supports login via Email, Google, and Apple. Available on Android and iOS.</p>
-
-  <div class="btn-group">
-    <a href="/en/terms-cyprus-explore.html" class="btn">Terms of Use</a>
-    <a href="/en/privacy-cyprus-explore.html" class="btn">Privacy Policy</a>
-    <a href="/en/support-cyprus-explore.html" class="btn">Support</a>
-    <a href="/en/index.html" class="btn">Back to All Apps</a>
-  </div>
-
-  <footer>
-    <p>© 2026 Moreman Games — <a href="mailto:support@moreman.games">support@moreman.games</a></p>
+      </ul>
+      <div class="resources">
+        <a href="support-cyprus-explore.html">Support</a>
+        <a href="terms-cyprus-explore.html">Terms of use</a>
+        <a href="privacy-cyprus-explore.html">Privacy policy</a>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap bottom">
+      <strong>Contact</strong>
+      <a href="mailto:support@moreman.games">support@moreman.games</a>
+      <a href="https://t.me/moreman_games"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram</a>
+      <small>© 2026 Moreman Games</small>
+    </div>
   </footer>
-
-</div>
-</div>
-
+  <dialog id="viewer" aria-labelledby="screenshots-heading">
+    <img alt="">
+    <div class="viewer-controls">
+      <button class="previous" aria-label="Previous screenshot">←</button>
+      <output aria-live="polite"></output>
+      <button class="next" aria-label="Next screenshot">→</button>
+      <button class="close" aria-label="Close" autofocus>×</button>
+    </div>
+  </dialog>
 </body>
 </html>

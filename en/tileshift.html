@@ -1,173 +1,74 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TileShift: Businka Mahjong — Moreman Games</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="TileShift: Businka Mahjong is a relaxing tile-matching puzzle game with 800+ handcrafted levels, cozy visuals, and Businka the cat.">
+  <meta name="description" content="Match tiles with Businka the cat across 800+ handcrafted levels.">
   <link rel="canonical" href="https://moreman.games/en/tileshift.html">
   <link rel="alternate" hreflang="ru" href="https://moreman.games/tileshift.html">
   <link rel="alternate" hreflang="en" href="https://moreman.games/en/tileshift.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Moreman Games">
+  <meta property="og:title" content="TileShift: Businka Mahjong — Moreman Games">
+  <meta property="og:description" content="Match tiles with Businka the cat across 800+ handcrafted levels.">
+  <meta property="og:url" content="https://moreman.games/en/tileshift.html">
+  <meta property="og:image" content="https://moreman.games/images/tileshift-share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/images/favicon.png">
+  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio1">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link rel="icon" href="/images/favicon.png" type="image/png">
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: url('/images/background.jpg') no-repeat center center fixed;
-      background-size: cover;
-      color: white;
-    }
-
-    .overlay {
-      background-color: rgba(0, 0, 0, 0.6);
-      min-height: 100vh;
-      padding: 40px 20px;
-      box-sizing: border-box;
-    }
-
-    .container {
-      max-width: 800px;
-      margin: 0 auto;
-      background-color: rgba(20, 20, 20, 0.8);
-      padding: 30px;
-      border-radius: 20px;
-      box-shadow: 0 0 15px rgba(0,0,0,0.7);
-    }
-
-    h1 {
-      text-align: center;
-      font-size: 2.5em;
-      background: linear-gradient(to right, #ffd700, #ffa500);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      margin-bottom: 30px;
-    }
-
-    .cover {
-      text-align: center;
-      margin-bottom: 25px;
-    }
-
-    .cover img {
-      width: 60%;
-      max-width: 300px;
-      border-radius: 12px;
-      box-shadow: 0 0 15px rgba(255,255,255,0.15);
-    }
-
-    p {
-      line-height: 1.6;
-      font-size: 1.1em;
-      margin-bottom: 20px;
-    }
-
-    .screenshots {
-      margin-top: 30px;
-    }
-
-    .screenshots-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-      margin-top: 20px;
-    }
-
-    .screenshots-grid img {
-      width: 100%;
-      border-radius: 12px;
-      box-shadow: 0 0 10px rgba(255,255,255,0.15);
-      display: block;
-    }
-
-    .btn-group {
-      text-align: center;
-      margin-bottom: 20px;
-    }
-
-    .btn {
-      display: inline-block;
-      margin: 10px 5px;
-      padding: 10px 20px;
-      background-color: #00ffff;
-      color: #000;
-      font-weight: bold;
-      border-radius: 6px;
-      text-decoration: none;
-      transition: background 0.3s, transform 0.3s;
-    }
-
-    .btn:hover {
-      background-color: #00dddd;
-      transform: scale(1.05);
-    }
-
-    .store-btn {
-      min-width: 180px;
-    }
-
-    footer {
-      text-align: center;
-      margin-top: 40px;
-      font-size: 0.9em;
-      color: #cccccc;
-    }
-
-    footer a {
-      color: #cccccc;
-      text-decoration: underline;
-    }
-
-    @media (max-width: 700px) {
-      .screenshots-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-  
-/* Language toggle */
-.lang-switch {
-  position: fixed;
-  top: 10px;
-  right: 10px;
-  z-index: 9999;
-  background: rgba(0,0,0,0.5);
-  padding: 4px 6px;
-  border-radius: 8px;
-  backdrop-filter: blur(4px);
-}
-.lang-btn {
-  color: #fff;
-  text-decoration: none;
-  margin: 0 4px;
-  font-weight: bold;
-  padding: 2px 6px;
-  border-radius: 4px;
-}
-.lang-btn:hover { background: rgba(255,255,255,0.2); }
-.lang-btn.active { background: #00ffff; color: #000; }
-</style>
+  <script defer src="/assets/js/gallery.js"></script>
 </head>
-<body>
-
-<div class="lang-switch">
-  <a href="/tileshift.html" class="lang-btn">RU</a>
-  <a href="/en/tileshift.html" class="lang-btn active">EN</a>
-</div>
-
-  <div class="overlay">
-    <div class="container">
-      <h1>TileShift: Businka Mahjong</h1>
-
-      <div class="cover">
-        <img src="/images/tileshift-cover.png" alt="TileShift: Businka Mahjong Cover">
+<body class="tileshift">
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="/en/"><span><img src="/images/brand.webp" alt="" width="68" height="68"></span>Moreman <b>Games</b></a>
+      <nav>
+        <a href="/en/#pc">PC games</a>
+        <a href="/en/#mobile">Mobile</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="languages">
+        <a lang="ru" href="/tileshift.html">RU</a>
+        <a lang="en" href="/en/tileshift.html" aria-current="page">EN</a>
       </div>
-
-      <p><strong>TileShift: Businka Mahjong</strong> is a relaxing tile-matching puzzle game inspired by classic mahjong mechanics and cozy casual adventures.</p>
-
-      <p>Join <strong>Businka the cat</strong> on a calm and colorful journey through handcrafted levels, beautiful locations, and satisfying puzzles.</p>
-
-      <h2 style="color:#ffa500;">Features</h2>
-      <ul style="line-height: 1.7; margin-bottom: 20px; padding-left: 20px;">
+    </div>
+  </header>
+  <main>
+    <section class="wrap product">
+      <img class="product-art" src="/images/tileshift.webp" alt="">
+      <div>
+        <div class="eyebrow">Android · iOS</div>
+        <h1>TileShift: Businka Mahjong</h1>
+        <p>Match tiles with Businka the cat across 800+ handcrafted levels.</p>
+        <div class="stores"><a class="button store" href="https://play.google.com/store/apps/details?id=com.MoremanGames.Tileshift" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a>
+            <a class="button store" href="https://apps.apple.com/cy/app/tileshift-businka-mahjong/id6759796590" target="_blank" rel="noopener"><i class="fa-brands fa-apple" aria-hidden="true"></i> App Store</a></div>
+      </div>
+    </section>
+    <section class="wrap block">
+      <h2 id="screenshots-heading">Screenshots</h2>
+      <div class="gallery portrait">
+        <a href="/images/tileshift-screen1-en.webp">
+          <img width="640" height="1385" src="/images/tileshift-screen1-en.webp" loading="lazy" alt="TileShift: Businka Mahjong · Screenshot 1">
+        </a>
+        <a href="/images/tileshift-screen2-en.webp">
+          <img width="640" height="1385" src="/images/tileshift-screen2-en.webp" loading="lazy" alt="TileShift: Businka Mahjong · Screenshot 2">
+        </a>
+        <a href="/images/tileshift-screen3-en.webp">
+          <img width="640" height="1385" src="/images/tileshift-screen3-en.webp" loading="lazy" alt="TileShift: Businka Mahjong · Screenshot 3">
+        </a>
+        <a href="/images/tileshift-screen4-en.webp">
+          <img width="640" height="1385" src="/images/tileshift-screen4-en.webp" loading="lazy" alt="TileShift: Businka Mahjong · Screenshot 4">
+        </a>
+        <a href="/images/tileshift-screen5-en.webp">
+          <img width="640" height="1385" src="/images/tileshift-screen5-en.webp" loading="lazy" alt="TileShift: Businka Mahjong · Screenshot 5">
+        </a>
+      </div>
+    </section>
+    <section class="wrap block">
+      <h2>Features</h2>
+      <ul class="features">
         <li>Relaxing and intuitive gameplay</li>
         <li>More than <strong>800 handcrafted levels</strong></li>
         <li>Cozy cat-themed atmosphere</li>
@@ -177,41 +78,29 @@
         <li>Daily rewards and progression</li>
         <li>Designed for short relaxing sessions or long playtime</li>
       </ul>
-
-      <p>Match tiles, clear the board, and sharpen your attention and strategy skills while enjoying a warm and cozy visual style.</p>
-
-      <p>Unlock new challenges, discover charming locations, and follow Businka through relaxing puzzle adventures.</p>
-
-      <p>Whether you want to unwind after work or challenge yourself with increasingly difficult puzzles, <strong>TileShift: Businka Mahjong</strong> is easy to learn and satisfying to master.</p>
-
-      <div class="btn-group">
-        <a href="https://apps.apple.com/cy/app/tileshift-businka-mahjong/id6759796590" class="btn store-btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> App Store</a>
-        <a href="https://play.google.com/store/apps/details?id=com.MoremanGames.Tileshift" class="btn store-btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-google-play"></i> Google Play</a>
+      <div class="resources">
+        <a href="support-tileshift.html">Support</a>
+        <a href="terms-tileshift.html">Terms of use</a>
+        <a href="privacy-tileshift.html">Privacy policy</a>
       </div>
-      
-<div class="screenshots">
-  <h2 style="text-align:center; color:#ffa500;">Screenshots</h2>
-  <div class="screenshots-grid">
-    <img src="/images/tileshift-screen1-en.png" alt="Screenshot 1">
-    <img src="/images/tileshift-screen2-en.png" alt="Screenshot 2">
-    <img src="/images/tileshift-screen3-en.png" alt="Screenshot 3">
-    <img src="/images/tileshift-screen4-en.png" alt="Screenshot 4">
-    <img src="/images/tileshift-screen5-en.png" alt="Screenshot 5">
-  </div>
-</div>
-
-      
-      <div class="btn-group">
-        <a href="terms-tileshift.html" class="btn">Terms of Service</a>
-        <a href="privacy-tileshift.html" class="btn">Privacy Policy</a>
-        <a href="support-tileshift.html" class="btn">Support</a>
-        <a href="index.html" class="btn">Back to games</a>
-      </div>
-
-      <footer>
-        <p>© 2026 Moreman Games — <a href="mailto:support@moreman.games">support@moreman.games</a></p>
-      </footer>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap bottom">
+      <strong>Contact</strong>
+      <a href="mailto:support@moreman.games">support@moreman.games</a>
+      <a href="https://t.me/moreman_games"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram</a>
+      <small>© 2026 Moreman Games</small>
     </div>
-  </div>
+  </footer>
+  <dialog id="viewer" aria-labelledby="screenshots-heading">
+    <img alt="">
+    <div class="viewer-controls">
+      <button class="previous" aria-label="Previous screenshot">←</button>
+      <output aria-live="polite"></output>
+      <button class="next" aria-label="Next screenshot">→</button>
+      <button class="close" aria-label="Close" autofocus>×</button>
+    </div>
+  </dialog>
 </body>
 </html>
