@@ -16,20 +16,22 @@
   <meta property="og:image" content="https://moreman.games/images/cyprus-explore-splash.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/images/favicon.png">
-  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio1">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preload" href="/assets/fonts/manrope.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio2">
+  <meta name="theme-color" content="#0c0c16">
   <script defer src="/assets/js/gallery.js"></script>
 </head>
 <body class="cyprus-explore">
-  <header>
+  <header id="top">
     <div class="wrap top">
       <a class="brand" href="/en/"><span><img src="/images/brand.webp" alt="" width="68" height="68"></span>Moreman <b>Games</b></a>
-      <nav>
+      <nav aria-label="Main navigation">
         <a href="/en/#pc">PC games</a>
         <a href="/en/#mobile">Mobile</a>
+        <a href="/en/#studio">Studio</a>
         <a href="#contact">Contact</a>
       </nav>
-      <div class="languages">
+      <div class="languages" role="group" aria-label="Language">
         <a lang="ru" href="/cyprus-explore.html">RU</a>
         <a lang="en" href="/en/cyprus-explore.html" aria-current="page">EN</a>
       </div>
@@ -39,6 +41,7 @@
     <section class="wrap product">
       <img class="product-art" src="/images/cyprus-explore-splash.jpg" alt="">
       <div>
+        <a class="back" href="/en/#mobile">← All mobile projects</a>
         <div class="eyebrow">Android · iOS</div>
         <h1>Cyprus Explore</h1>
         <p>Find a beach, check the water temperature and plan a route to the sights of Cyprus.</p>
@@ -98,11 +101,21 @@
     </section>
   </main>
   <footer id="contact">
-    <div class="wrap bottom">
-      <strong>Contact</strong>
-      <a href="mailto:support@moreman.games">support@moreman.games</a>
-      <a href="https://t.me/moreman_games"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram</a>
+    <div class="wrap foot-grid">
+      <div>
+        <h2>Contact</h2>
+        <p>Player support, partnerships and press enquiries</p>
+        <a class="mail" href="mailto:support@moreman.games">support@moreman.games</a>
+      </div>
+      <div class="foot-links">
+        <a href="/en/#studio">Studio</a>
+        <a href="/en/kark.html#press">Press</a>
+        <a href="https://t.me/moreman_games"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram</a>
+      </div>
+    </div>
+    <div class="wrap copyright">
       <small>© 2026 Moreman Games</small>
+      <a href="#top">Back to top ↑</a>
     </div>
   </footer>
   <dialog id="viewer" aria-labelledby="screenshots-heading">

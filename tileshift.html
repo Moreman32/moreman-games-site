@@ -16,20 +16,22 @@
   <meta property="og:image" content="https://moreman.games/images/tileshift-share.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/images/favicon.png">
-  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio1">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preload" href="/assets/fonts/manrope.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio2">
+  <meta name="theme-color" content="#0c0c16">
   <script defer src="/assets/js/gallery.js"></script>
 </head>
 <body class="tileshift">
-  <header>
+  <header id="top">
     <div class="wrap top">
       <a class="brand" href="/"><span><img src="/images/brand.webp" alt="" width="68" height="68"></span>Moreman <b>Games</b></a>
-      <nav>
+      <nav aria-label="Основное меню">
         <a href="/#pc">Игры для ПК</a>
         <a href="/#mobile">Мобильные</a>
+        <a href="/#studio">О студии</a>
         <a href="#contact">Контакты</a>
       </nav>
-      <div class="languages">
+      <div class="languages" role="group" aria-label="Язык">
         <a lang="ru" href="/tileshift.html" aria-current="page">RU</a>
         <a lang="en" href="/en/tileshift.html">EN</a>
       </div>
@@ -39,6 +41,7 @@
     <section class="wrap product">
       <img class="product-art" src="/images/tileshift.webp" alt="">
       <div>
+        <a class="back" href="/#mobile">← Все мобильные проекты</a>
         <div class="eyebrow">Android · iOS</div>
         <h1>TileShift: Businka Mahjong</h1>
         <p>Ищите пары тайлов вместе с кошкой Бусинкой на 800+ уровнях, созданных вручную.</p>
@@ -86,11 +89,21 @@
     </section>
   </main>
   <footer id="contact">
-    <div class="wrap bottom">
-      <strong>Контакты</strong>
-      <a href="mailto:support@moreman.games">support@moreman.games</a>
-      <a href="https://t.me/moreman_games"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram</a>
+    <div class="wrap foot-grid">
+      <div>
+        <h2>Контакты</h2>
+        <p>Поддержка игроков, сотрудничество и запросы прессы</p>
+        <a class="mail" href="mailto:support@moreman.games">support@moreman.games</a>
+      </div>
+      <div class="foot-links">
+        <a href="/#studio">О студии</a>
+        <a href="/kark.html#press">Для прессы</a>
+        <a href="https://t.me/moreman_games"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram</a>
+      </div>
+    </div>
+    <div class="wrap copyright">
       <small>© 2026 Moreman Games</small>
+      <a href="#top">Наверх ↑</a>
     </div>
   </footer>
   <dialog id="viewer" aria-labelledby="screenshots-heading">

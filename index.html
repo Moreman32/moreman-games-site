@@ -16,19 +16,34 @@
   <meta property="og:image" content="https://moreman.games/images/kark-share.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/images/favicon.png">
-  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio1">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preload" href="/assets/fonts/manrope.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio2">
+  <meta name="theme-color" content="#0c0c16">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Moreman Games",
+  "url": "https://moreman.games/",
+  "logo": "https://moreman.games/images/logo.png",
+  "email": "support@moreman.games",
+  "sameAs": [
+    "https://t.me/moreman_games"
+  ]
+}
+  </script>
 </head>
 <body class="home">
-  <header>
+  <header id="top">
     <div class="wrap top">
       <a class="brand" href="/"><span><img src="/images/brand.webp" alt="" width="68" height="68"></span>Moreman <b>Games</b></a>
-      <nav>
+      <nav aria-label="Основное меню">
         <a href="/#pc">Игры для ПК</a>
         <a href="/#mobile">Мобильные</a>
+        <a href="/#studio">О студии</a>
         <a href="#contact">Контакты</a>
       </nav>
-      <div class="languages">
+      <div class="languages" role="group" aria-label="Язык">
         <a lang="ru" href="/" aria-current="page">RU</a>
         <a lang="en" href="/en/">EN</a>
       </div>
@@ -40,10 +55,10 @@
         <div class="hero-copy">
           <div class="eyebrow"><i class="fa-brands fa-windows" aria-hidden="true"></i> Windows <span></span> Скоро в Steam</div>
           <h1>Kark <em>and the</em> <br>Totem Path</h1>
-          <p>Собирайте цепочки рунических шаров и восстанавливайте Тропу тотемов в семи землях стихий вместе с вороном Карком.</p>
+          <p>Разбивайте цепочки рунических шаров и открывайте тайны семи земель. Ваш проводник — язвительный ворон Карк.</p>
           <div class="actions">
             <a class="button primary" href="https://store.steampowered.com/app/5203310/Kark_and_the_Totem_Path/?utm_source=moreman.games&amp;utm_medium=website&amp;utm_campaign=kark_wishlist&amp;utm_content=home_ru" target="_blank" rel="noopener"><i class="fa-brands fa-steam" aria-hidden="true"></i> В желаемое в Steam</a>
-            <a class="button secondary" href="kark.html">Подробнее →</a>
+            <a class="button secondary" href="kark.html">Об игре →</a>
           </div>
         </div>
       </div>
@@ -82,13 +97,34 @@
         </article>
       </div>
     </section>
+    <section class="wrap studio" id="studio">
+      <div>
+        <div class="eyebrow">О студии</div>
+        <h2>Moreman Games</h2>
+      </div>
+      <div>
+        <p>Мы создаём игры для ПК и смартфонов. В TileShift кошка Бусинка помогает искать пары тайлов, а в Kark and the Totem Path ворон Карк ведёт игрока через семь земель стихий.</p>
+        <p>Ещё мы сделали Cyprus Explore — путеводитель по пляжам и достопримечательностям Кипра.</p>
+        <a class="more" href="kark.html#press">Материалы для прессы →</a>
+      </div>
+    </section>
   </main>
   <footer id="contact">
-    <div class="wrap bottom">
-      <strong>Контакты</strong>
-      <a href="mailto:support@moreman.games">support@moreman.games</a>
-      <a href="https://t.me/moreman_games"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram</a>
+    <div class="wrap foot-grid">
+      <div>
+        <h2>Контакты</h2>
+        <p>Поддержка игроков, сотрудничество и запросы прессы</p>
+        <a class="mail" href="mailto:support@moreman.games">support@moreman.games</a>
+      </div>
+      <div class="foot-links">
+        <a href="/#studio">О студии</a>
+        <a href="/kark.html#press">Для прессы</a>
+        <a href="https://t.me/moreman_games"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram</a>
+      </div>
+    </div>
+    <div class="wrap copyright">
       <small>© 2026 Moreman Games</small>
+      <a href="#top">Наверх ↑</a>
     </div>
   </footer>
 </body>
