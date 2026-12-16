@@ -127,12 +127,13 @@
       <h1>Privacy Policy — Bukvoplet</h1>
 
       <p><strong>Effective Date:</strong> August 1, 2026<br>
-      <strong>Last Updated:</strong> August 1, 2026</p>
+      <strong>Last Updated:</strong> December 17, 2026</p>
 
       <p><strong>Bukvoplet</strong> is a mobile game developed by <strong>Moreman Games</strong>. We respect your privacy and are committed to protecting player data. This Privacy Policy describes what information may be collected, how it is used, and what rights you have.</p>
 
       <h2>1. What data we collect</h2>
-      <p>We do not require you to create an account and generally do not directly ask for personal information such as your name, postal address, or email unless you choose to provide it, for example when contacting support. However, the game and integrated SDKs may process technical and identifier data needed for app functionality, analytics, diagnostics, and advertising, such as:</p>
+      <p>In version 2.0, cloud saving is optional. You can play Bukvoplet without signing up. If you choose cloud saving, enter an email address and a password. We use Google Firebase Authentication for registration, email verification, sign-in and password recovery. Your Firebase user ID links your account to your cloud level.</p>
+      <p>The app and its SDKs may process the following data.</p>
       <ul>
         <li>Device information: model, OS, language, region, IP (anonymized)</li>
         <li>Unique identifiers: IDFA (iOS), AAID (Android), Firebase Installation ID and/or identifiers related to messaging and analytics</li>
@@ -156,17 +157,19 @@
         <li><strong>Unity Ads</strong> — advertising and analytics (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">privacy policy</a>)</li>
         <li><strong>Google Mobile Ads (AdMob)</strong> — ad delivery, ad measurement, and consent management (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>)</li>
         <li><strong>Firebase Analytics</strong> — usage analytics (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>)</li>
+        <li>Firebase Crashlytics and Remote Config for crash reporting and app configuration (<a href="https://firebase.google.com/support/privacy">Firebase</a>)</li>
         <li><strong>Firebase Auth</strong> — authentication services and related technical identifiers (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>)</li>
         <li><strong>Firebase Firestore</strong> — app data storage and synchronization (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>)</li>
         <li><strong>Firebase Messaging</strong> — push notification delivery and related message tokens/identifiers (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>)</li>
       </ul>
 
       <h2>4. Data transfer and storage</h2>
-      <p>Game progress and settings are stored locally on your device. Anonymized data may be transferred to third-party servers (EU, US, and others). We do not sell your data to third parties.</p>
+      <p>When you choose to save, the game stores your level number in Cloud Firestore in the European eur3 location. Coins, hints, unfinished puzzles and rewards stay on your device. Uninstalling the game may remove local progress and does not delete your cloud account. You can change your analytics choice separately in the main menu.</p>
+      <p>Service providers may process technical data in the EU, the US and other countries. We do not sell your data.</p>
 
       <h2>5. Legal basis</h2>
       <ul>
-        <li><strong>GDPR/UK GDPR</strong>: Legitimate Interest (analytics, security), Consent (ads)</li>
+        <li><strong>GDPR/UK GDPR</strong>: Legitimate Interest (security), Consent (optional analytics and personalized ads)</li>
         <li><strong>CCPA/CPRA</strong>: We do not sell personal data; you may opt out of data sharing</li>
         <li><strong>COPPA and similar children's privacy laws</strong>: if you believe that a child has provided data in a way that does not comply with applicable law, contact us at support@moreman.games and we will review the request in accordance with applicable law.</li>
       </ul>
@@ -177,7 +180,7 @@
         <li>Correct or delete your data</li>
         <li>Restrict processing</li>
         <li>Opt-out of personalized advertising</li>
-        <li>Data deletion request: you can request deletion of data associated with you by contacting support@moreman.games with the subject "Data Deletion Request". We will confirm receipt of your request and delete the data within a reasonable timeframe in accordance with applicable law.</li>
+        <li><a href="delete-bukvoplet.html">Delete your account and cloud data</a></li>
       </ul>
       <p>To exercise your rights, contact us at <a href="mailto:support@moreman.games">support@moreman.games</a></p>
 
@@ -192,7 +195,7 @@
       <p>We use secure transmission (HTTPS) and trusted SDKs. However, no method of storage or transmission can be guaranteed to be completely secure.</p>
 
       <h2>9. Data retention</h2>
-      <p>Technical and analytics data are stored only as long as necessary for the stated purposes. Local game data is deleted automatically when the app is uninstalled.</p>
+      <p>Technical and analytics data are stored only as long as necessary for the stated purposes. Account and cloud level data are kept while the account exists.</p>
 
       <h2>10. Changes</h2>
       <p>We may update this Privacy Policy. The effective date will be updated at the top of the document.</p>
