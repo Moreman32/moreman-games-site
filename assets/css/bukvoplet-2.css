@@ -1,0 +1,17 @@
+.bukvoplet { --accent:#ffd476; --tint:#094351; }
+body.bukvoplet main { background:radial-gradient(ellipse 75% 700px at 16% 160px,#094351,transparent); }
+.bukvoplet .product h1 { font-size:clamp(2rem,5vw,4.7rem); }
+.bukvoplet .product .version { color:#91e4dd; font-size:.55em; white-space:nowrap; }
+.bukvoplet .rail-title { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.rail-controls { display:flex; gap:8px; }
+.rail-controls[hidden] {display:none;}
+.rail-controls button { border:1px solid var(--line); background:#16303a; color:var(--accent); font-size:22px; border-radius:50%; width:44px; height:44px; cursor:pointer; }
+.rail-controls button:disabled { opacity:.42; cursor:default; }
+.bukvoplet .gallery.portrait { max-width:none; grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:calc((100% - 56px)/5); gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; padding:3px 0 14px; scrollbar-color:#ca9e52 #19242e; }
+.bukvoplet .gallery a { scroll-snap-align:start; }
+.bukvoplet .gallery a:focus-visible {outline-offset:-4px;}
+.bukvoplet .features { list-style:none; padding:0; gap:24px; }
+.bukvoplet .features li { border-top:1px solid var(--line); padding-top:16px; }
+.bukvoplet .features strong { display:block; font-size:1.15rem; color:var(--accent); margin-bottom:6px; }
+@media(max-width:980px){.bukvoplet .gallery.portrait{grid-auto-columns:29%;}}
+@media(max-width:600px){.bukvoplet .gallery.portrait{grid-auto-columns:46%;gap:10px;}.bukvoplet .rail-title h2{font-size:1.4rem;}}
