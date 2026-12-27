@@ -417,10 +417,9 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
 .filters i { font-size: 1.23em; }
 .filters .fa-apple { transform: translateY(-1px); }
 
-/* A single baseline for the landscape cover (616×353) and the two 2:3 covers. */
 .shelf {
-  display: grid; align-items: start; gap: clamp(18px, 2vw, 30px);
-  grid-template-columns: minmax(0, 2.61756fr) repeat(2, minmax(0, 1fr));
+  display: grid; grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: clamp(12px,1.8vw,28px);
 }
 .card { position: relative; --curve: clamp(13px, 1.25vw, 20px); min-width: 0; }
 .project { display: block; border-radius: var(--curve); }
@@ -461,7 +460,6 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
 .card .button:hover { background: #ffffff15; border-color: #ffffff60; }
 .card .button i { font-size: 1.28em; }
 .card .button .icon { width: 18px; height: 18px; }
-.shelf .tileshift .button { padding-inline: 9px; }
 .synopsis, .showroom[data-filter=ios] .tagline,
 .showroom[data-filter=android] [data-store=app_store],
 .showroom[data-filter=ios] [data-store=google_play] { display: none; }
@@ -478,11 +476,6 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
     position: absolute; inset: 50% auto auto 0; width: var(--cover); translate: 0 -50%;
   }
   .showroom:not([data-filter=all]) .shelf .caption { padding-top: 0; }
-}
-@media (min-width: 591px) and (max-width: 940px) {
-  .shelf .card { align-content: center; padding-left: calc(var(--cover) + var(--gutter, 4%)); aspect-ratio: var(--ratio); }
-  .shelf .art { position: absolute; inset: 50% auto auto 0; width: var(--cover); translate: 0 -50%; }
-  .shelf .caption { padding-top: 0; }
 }
 @media (max-width: 590px) {
   .showroom[data-filter=ios] .tileshift { align-content: center; padding-left: calc(var(--cover) + var(--gutter)); aspect-ratio: var(--ratio); }
@@ -553,7 +546,6 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
 
 @media (max-width: 1270px) {
   .shelf .button { padding-inline: 10px; font-size: .81rem; gap: 6px; }
-  .shelf .tileshift .button { padding-inline: 7px; }
   .card .stores { gap: 6px; }
   .go { width: 34px; height: 34px; }
 }
@@ -564,10 +556,6 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
   .go { grid-row: 1; }
   .card .stores { margin-top: 12px; }
   .filters button { padding-inline: 13px; }
-}
-@media (min-width: 941px) and (max-width: 1170px) {
-  .showroom[data-filter=all] .tileshift .button { flex: auto; padding-inline: 4px; font-size: .78rem; }
-  .showroom[data-filter=all] .tileshift .button i { display: none; }
 }
 @media (max-width: 1000px) {
   .card .button { font-size: .79rem; padding-inline: 8px; }
@@ -584,22 +572,22 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
   .showroom .section-head h2 { font-size: clamp(1.92rem, 4.9vw, 2.6rem); }
   .caption h3 { font-size: clamp(1rem, 2.5vw, 1.4rem); }
   .caption p { font-size: .83rem; }
-  .card.kark h3 { font-size: clamp(1.05rem,3.2vw,1.55rem); }
+  .showroom[data-filter=pc] .kark h3 { font-size: clamp(1.05rem,3.2vw,1.55rem); }
   .applications .caption p { font-size: .87rem; }
   .applications .button { min-height: 40px; }
   .applications .shots-link { padding-inline: 4px; }
 }
 @media (min-width: 591px) and (max-width: 940px) {
-  .shelf { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px 3.2vw; }
-  .shelf .kark { grid-column: 1 / -1; --cover: 47%; --ratio: 1 / .27; --gutter: 3%; }
-  .showroom:not([data-filter=ios]) .shelf .card:not(.kark) {
+  .showroom:not([data-filter=all]) .shelf { gap: 24px 3.2vw; }
+  .showroom[data-filter=pc] .kark { --cover: 47%; --ratio: 1 / .27; --gutter: 3%; }
+  .showroom:is([data-filter=android],[data-filter=mobile]) .shelf .card:not(.kark) {
     --cover: 39%; --ratio: 1 / .585; --gutter: 4.5%;
   }
   .showroom[data-filter=ios] .tileshift { --cover: 25%; --ratio: 1 / .375; }
   .showroom[data-filter=ios] .tileshift .caption { max-width: 22rem; }
-  .showroom:is([data-filter=all],[data-filter=mobile]) .shelf .card:not(.kark) .button { width: 100%; }
+  .showroom[data-filter=mobile] .shelf .card:not(.kark) .button { width: 100%; }
   /* Reserve the same two store rows for both mobile games. */
-  .showroom:is([data-filter=all],[data-filter=mobile]) .shelf .card:not(.kark) .stores {
+  .showroom[data-filter=mobile] .shelf .card:not(.kark) .stores {
     display: grid; grid-template-rows: repeat(2, 38px);
   }
   .shelf .card:not(.kark) .button { min-height: 38px; }
@@ -619,11 +607,10 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
   .showroom .section-head { padding: 16px 0; }
   .showroom .section-head h2 { font-size: clamp(1.75rem, 8.6vw, 2.8rem); }
   .filters button { padding-inline: 9px; font-size: .81rem; }
-  .shelf { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 19px 4vw; }
-  .shelf .kark { grid-column: 1 / -1; }
-  .card.kark .project { display: grid; grid-template-columns: 48% 1fr; align-items: center; gap: 14px; }
-  .card.kark .caption { padding: 0; }
-  .card.kark h3 { font-size: clamp(1rem, 4.65vw, 1.28rem); line-height: 1.18; }
+  .showroom:not([data-filter=all]) .shelf { gap: 19px 4vw; }
+  .showroom[data-filter=pc] .kark .project { display: grid; grid-template-columns: 48% 1fr; align-items: center; gap: 14px; }
+  .showroom[data-filter=pc] .kark .caption { padding: 0; }
+  .showroom[data-filter=pc] .kark h3 { font-size: clamp(1rem, 4.65vw, 1.28rem); line-height: 1.18; }
   .caption h3 { letter-spacing: -.035em; }
   .caption { padding-top: 9px; }
   .caption p { font-size: .8rem; }
@@ -655,8 +642,93 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
 @media (max-width: 380px) {
   .caption h3 { font-size: .93rem; }
   .caption p { font-size: .74rem; }
-  .card.kark .project { gap: 10px; }
+  .showroom[data-filter=pc] .kark .project { gap: 10px; }
   .filters button { padding-inline: 7px; }
+}
+
+/* All games get the same frame and artwork area. With a landscape width
+   of W, a 2:3 poster needs a width of W × sqrt((353 / 616) × (2 / 3)). */
+.shelf .kark { --tint: #482b64; --cover-art: url('/images/kark-steam-cover.webp'); }
+.shelf .tileshift { --tint: #224d79; --cover-art: url('/images/tileshift.webp'); }
+.shelf .bukvoplet { --tint: #144b50; --cover-art: url('/images/bukvoplet-2/cover.webp'); }
+.showroom[data-filter=all] .shelf .card {
+  display: flex; flex-direction: column; isolation: isolate; overflow: hidden;
+  border-radius: var(--curve); border: 1px solid #ffffff24;
+  background: linear-gradient(180deg, #1d1b29, #161622);
+  transition: border-color .25s, box-shadow .25s;
+}
+.showroom[data-filter=all] .shelf .card:has(.project:is(:hover,:focus-visible)) {
+  border-color: #ffda9299; box-shadow: 0 10px 24px -16px #000b;
+}
+.showroom[data-filter=all] .shelf .card:has(.project:focus-visible) {
+  outline: 3px solid var(--accent); outline-offset: 3px;
+}
+.showroom[data-filter=all] .shelf .project { display: flex; flex-direction: column; flex: 1; }
+.showroom[data-filter=all] .shelf .art {
+  display: grid; place-items: center; aspect-ratio: 1.079; width: 100%;
+  border-radius: 0; background: none; box-shadow: none; isolation: isolate;
+}
+/* Diffuse colour from each original cover into its own background. */
+.showroom[data-filter=all] .shelf .art::before {
+  content: ""; position: absolute; z-index: -1; inset: -10%;
+  background: var(--cover-art) center / cover; opacity: .3; filter: blur(20px);
+  mask-image: linear-gradient(black 42%, transparent 92%);
+}
+.showroom[data-filter=all] .shelf .art::after {
+  border: none; z-index: -1;
+  background: radial-gradient(ellipse 66% 65% at 50% 35%, var(--tint), transparent);
+  opacity: .6;
+}
+.showroom[data-filter=all] .shelf .art img {
+  width: 54.9%; border-radius: clamp(7px, .8vw, 12px);
+  box-shadow: 0 10px 24px #0007, 0 0 0 1px #ffffff38;
+  transition: transform .36s cubic-bezier(.22,.7,.25,1);
+}
+.showroom[data-filter=all] .kark .art img { width: 88.8%; }
+.showroom[data-filter=all] .shelf .caption { margin: auto 5.6%; padding-top: 10px; }
+.showroom[data-filter=all] .shelf h3 { font-size: clamp(1rem, 1.66vw, 1.52rem); }
+.showroom[data-filter=all] .shelf .caption p { font-size: clamp(.75rem, 1.24vw, .96rem); }
+.showroom[data-filter=all] .shelf .stores { display: grid; grid-template-columns: 1fr 1fr; margin: 18px 5.6% 6%; }
+.showroom[data-filter=all] .shelf .button { padding-inline: 5px; }
+.showroom:not([data-filter=all]) .game-shots { display: none; }
+@media (max-width: 1170px) {
+  .showroom[data-filter=all] .shelf .go { width: 21px; height: 21px; background: none; border: 0; }
+  .showroom[data-filter=all] .shelf .stores { margin-top: 13px; }
+  .showroom[data-filter=all] .shelf .button { font-size: .79rem; gap: 5px; }
+}
+@media (max-width: 1000px) {
+  .showroom[data-filter=all] .shelf .stores { grid-template-columns: 1fr; }
+  .showroom[data-filter=all] .shelf .button { min-height: 40px; }
+  .showroom[data-filter=all] .shelf .caption { padding-top: 6px; }
+}
+@media (max-width: 940px) {
+  .showroom[data-filter=all] .kark .full-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .showroom[data-filter=all] .kark .platform { display: none; }
+}
+@media (max-width: 590px) {
+  .showroom[data-filter=all] .shelf { grid-template-columns: 1fr; grid-auto-rows: 1fr; }
+  .showroom[data-filter=all] .shelf .card {
+    display: grid; grid-template-columns: 49.5% 1fr; grid-template-rows: 1fr auto auto 1fr;
+    align-items: center; padding-block: 10px;
+  }
+  .showroom[data-filter=all] .shelf .project {
+    grid-area: 1 / 1 / -1 / -1; display: grid; grid-template: subgrid / subgrid; align-items: center;
+  }
+  @supports not (grid-template-columns: subgrid) {
+    .showroom[data-filter=all] .shelf .project { display: contents; }
+  }
+  .showroom[data-filter=all] .shelf .art { grid-area: 1 / 1 / -1; }
+  .showroom[data-filter=all] .shelf .art::before {
+    inset: -30% -50% -30% -20%; mask-image: linear-gradient(90deg, black 35%, transparent);
+  }
+  .showroom[data-filter=all] .shelf .art::after { inset: -35% -35% -35% -45%; background: radial-gradient(closest-side,var(--tint), transparent); }
+  .showroom[data-filter=all] .shelf .caption { grid-area: 2 / 2; padding: 0; margin: 0 5.5% 0 2%; }
+  .showroom[data-filter=all] .shelf h3 { font-size: clamp(.94rem,4.55vw,1.26rem); }
+  .showroom[data-filter=all] .shelf .caption p { font-size: clamp(.75rem,3.3vw,.88rem); }
+  .showroom[data-filter=all] .shelf .stores { grid-area: 3 / 2; margin: 10px 5.5% 0 2%; }
+}
+@media (max-width: 350px) {
+  .showroom[data-filter=all] .shelf .caption p { letter-spacing: -.02em; }
 }
 
 /* News and reading */
@@ -810,7 +882,8 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .previews a:hover { transform: translateY(-4px); }
   .applications .project:hover .art { transform: translateY(-4px); }
-  .shelf .project:hover .art { transform: translateY(-4px); box-shadow: 0 14px 36px -15px #000; }
+  .showroom[data-filter=all] .shelf .project:hover .art img { transform: translateY(-3px) scale(1.018); }
+  .showroom:not([data-filter=all]) .shelf .project:hover .art { transform: translateY(-4px); box-shadow: 0 14px 36px -15px #000; }
   .entry:hover > img { transform: scale(1.025); }
   :is(.entry,.link-arrow,.next-article):hover .icon { transform: translateX(4px); }
   .back:hover .icon { transform: translateX(-4px); }
