@@ -56,15 +56,6 @@
       }
     }
   }
-  if ('IntersectionObserver' in window && !motion.matches) {
-    const reveal = new IntersectionObserver(entries => {
-      for (const entry of entries) if (entry.isIntersecting) {
-        entry.target.classList.add('enter');
-        reveal.unobserve(entry.target);
-      }
-    });
-    document.querySelectorAll('.card,.journal article,.studio,.media-row,.faq').forEach(el => reveal.observe(el));
-  }
   document.addEventListener('click', e => {
     const link = e.target.closest('a[data-store]');
     if (!link) return;
