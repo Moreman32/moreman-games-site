@@ -17,20 +17,21 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/images/favicon.png?v=3">
   <link rel="preload" href="/assets/fonts/manrope.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio4">
+  <style>@media (prefers-reduced-motion: no-preference) and (scripting: enabled) { @view-transition { navigation: auto; } }</style>
+  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio9">
   <meta name="theme-color" content="#0c0c16">
-  <script defer src="/assets/js/gallery.js"></script>
-<script defer src="/assets/js/studio.js?v=4"></script>
+  <script defer src="/assets/js/gallery.js?v=9"></script>
+<script defer src="/assets/js/studio.js?v=9"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Kark and the Totem Path", "url": "https://moreman.games/en/kark.html", "inLanguage": "en", "operatingSystem": "Windows", "publisher": {"@type": "Organization", "name": "Moreman Games"}, "image": "https://moreman.games/images/kark-share.jpg"}</script></head>
 <body id="top" class="kark">
   <header>
     <div class="wrap top">
       <div class="brand-group"><button class="mascot" type="button" aria-label="Wink at Businka"><img src="/images/businka-112.png?v=3" alt="" width="44" height="44"><span class="eyes"></span><span class="paws" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button><a class="brand" href="/en/">Moreman <b>Games</b></a></div>
       <nav aria-label="Main navigation">
-        <a href="/en/#pc">PC games</a>
-        <a href="/en/#mobile">Mobile</a>
-        <a href="/en/news.html">Journal</a>
+        <a href="/en/#projects" aria-current="location">Projects</a>
+        <a href="/en/news.html">News</a>
         <a href="/en/studio.html">Studio</a>
+        <a href="/en/press.html">Press</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="languages" role="group" aria-label="Language">
@@ -44,12 +45,14 @@
       <div class="wrap game-layout">
         <img class="key-art" src="/images/kark-steam-cover.webp" width="616" height="353" alt="">
         <div class="hero-copy">
-          <div class="eyebrow"><i class="fa-brands fa-windows" aria-hidden="true"></i> Windows <span></span> Coming soon to Steam</div>
+          <a class="back" href="/en/#projects"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#back"/></svg>Back to projects</a>
+          <div class="eyebrow"><i class="fa-brands fa-windows" aria-hidden="true"></i> Windows <span></span> Demo on Steam</div>
           <h1>Kark <em>and the</em> <br>Totem Path</h1>
           <p>Fire a marble into a moving chain. Match three of the same colour to clear them, then line up your next shot for a cascade of combos.</p>
           <div class="actions">
             <a class="button primary" data-store="steam" data-product="kark" data-placement="kark" href="https://store.steampowered.com/app/5203310/Kark_and_the_Totem_Path/?utm_source=moreman.games&amp;utm_medium=website&amp;utm_campaign=kark_wishlist&amp;utm_content=game_en" target="_blank" rel="noopener"><i class="fa-brands fa-steam" aria-hidden="true"></i> Wishlist on Steam</a>
-            <a class="button secondary" href="#trailer">Trailer ↓</a>
+            <a class="button watch" href="/assets/video/kark.webm"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#play"/></svg>Gameplay</a>
+            <a class="button shots-link" href="#screenshots-heading"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#photos"/></svg>Screenshots</a>
           </div>
         </div>
       </div>
@@ -109,7 +112,7 @@
         <a class="mail" href="mailto:support@moreman.games">support@moreman.games</a>
       </div>
       <div class="foot-links">
-        <a href="/en/news.html">Journal</a>
+        <a href="/en/news.html">News</a>
         <a href="/en/studio.html">Studio</a>
         <a href="/en/press.html">Press</a>
         <a href="https://t.me/moreman_games"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram</a>
@@ -128,6 +131,13 @@
       <button class="next" aria-label="Next screenshot">→</button>
       <button class="close" aria-label="Close" autofocus>×</button>
     </div>
+  </dialog>
+  <dialog id="movie" aria-labelledby="film-title">
+    <div class="film-head">
+      <h2 id="film-title">Kark and the Totem Path</h2>
+      <button type="button" class="close" aria-label="Close" autofocus><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#close"/></svg></button>
+    </div>
+    <video controls playsinline preload="none" aria-label="Kark gameplay"></video>
   </dialog>
 </body>
 </html>

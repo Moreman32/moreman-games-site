@@ -17,20 +17,21 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/images/favicon.png?v=3">
   <link rel="preload" href="/assets/fonts/manrope.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio4">
+  <style>@media (prefers-reduced-motion: no-preference) and (scripting: enabled) { @view-transition { navigation: auto; } }</style>
+  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio9">
   <meta name="theme-color" content="#0c0c16">
-  <script defer src="/assets/js/gallery.js"></script>
-<script defer src="/assets/js/studio.js?v=4"></script>
+  <script defer src="/assets/js/gallery.js?v=9"></script>
+<script defer src="/assets/js/studio.js?v=9"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Kark and the Totem Path", "url": "https://moreman.games/kark.html", "inLanguage": "ru", "operatingSystem": "Windows", "publisher": {"@type": "Organization", "name": "Moreman Games"}, "image": "https://moreman.games/images/kark-share.jpg"}</script></head>
 <body id="top" class="kark">
   <header>
     <div class="wrap top">
       <div class="brand-group"><button class="mascot" type="button" aria-label="Подмигнуть Бусинке"><img src="/images/businka-112.png?v=3" alt="" width="44" height="44"><span class="eyes"></span><span class="paws" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button><a class="brand" href="/">Moreman <b>Games</b></a></div>
       <nav aria-label="Основное меню">
-        <a href="/#pc"><span class="long-label">Игры для ПК</span><span class="short-label">ПК</span></a>
-        <a href="/#mobile">Мобильные</a>
-        <a href="/news.html">Дневник</a>
-        <a href="/studio.html"><span class="long-label">О студии</span><span class="short-label">Студия</span></a>
+        <a href="/#projects" aria-current="location">Проекты</a>
+        <a href="/news.html">Новости</a>
+        <a href="/studio.html">О студии</a>
+        <a href="/press.html">Для прессы</a>
         <a href="#contact">Контакты</a>
       </nav>
       <div class="languages" role="group" aria-label="Язык">
@@ -44,12 +45,14 @@
       <div class="wrap game-layout">
         <img class="key-art" src="/images/kark-steam-cover.webp" width="616" height="353" alt="">
         <div class="hero-copy">
-          <div class="eyebrow"><i class="fa-brands fa-windows" aria-hidden="true"></i> Windows <span></span> Скоро в Steam</div>
+          <a class="back" href="/#projects"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#back"/></svg>К проектам</a>
+          <div class="eyebrow"><i class="fa-brands fa-windows" aria-hidden="true"></i> Windows <span></span> Демо в Steam</div>
           <h1>Kark <em>and the</em> <br>Totem Path</h1>
           <p>Запускайте шары в движущуюся цепочку. Соедините три шара одного цвета, чтобы они исчезли, и рассчитайте следующий ход для каскада совпадений.</p>
           <div class="actions">
             <a class="button primary" data-store="steam" data-product="kark" data-placement="kark" href="https://store.steampowered.com/app/5203310/Kark_and_the_Totem_Path/?utm_source=moreman.games&amp;utm_medium=website&amp;utm_campaign=kark_wishlist&amp;utm_content=game_ru" target="_blank" rel="noopener"><i class="fa-brands fa-steam" aria-hidden="true"></i> В желаемое в Steam</a>
-            <a class="button secondary" href="#trailer">Трейлер ↓</a>
+            <a class="button watch" href="/assets/video/kark.webm"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#play"/></svg>Геймплей</a>
+            <a class="button shots-link" href="#screenshots-heading"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#photos"/></svg>Скриншоты</a>
           </div>
         </div>
       </div>
@@ -109,8 +112,8 @@
         <a class="mail" href="mailto:support@moreman.games">support@moreman.games</a>
       </div>
       <div class="foot-links">
-        <a href="/news.html">Дневник</a>
-        <a href="/studio.html"><span class="long-label">О студии</span><span class="short-label">Студия</span></a>
+        <a href="/news.html">Новости</a>
+        <a href="/studio.html">О студии</a>
         <a href="/press.html">Для прессы</a>
         <a href="https://t.me/moreman_games"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram</a>
       </div>
@@ -128,6 +131,13 @@
       <button class="next" aria-label="Следующий скриншот">→</button>
       <button class="close" aria-label="Закрыть" autofocus>×</button>
     </div>
+  </dialog>
+  <dialog id="movie" aria-labelledby="film-title">
+    <div class="film-head">
+      <h2 id="film-title">Kark and the Totem Path</h2>
+      <button type="button" class="close" aria-label="Закрыть" autofocus><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#close"/></svg></button>
+    </div>
+    <video controls playsinline preload="none" aria-label="Геймплей Kark"></video>
   </dialog>
 </body>
 </html>

@@ -13,14 +13,20 @@ function showShot(index) {
   position.textContent = (current + 1) + ' / ' + shots.length;
 }
 
-shots.forEach((shot, index) => {
+function preview(shot, index) {
+  if (!viewer?.showModal) return;
+  shot.setAttribute('aria-haspopup', 'dialog');
   shot.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
     event.preventDefault();
     showShot(index);
     viewer.showModal();
   });
-});
+}
+
+shots.forEach(preview);
+const shortcut = document.querySelector('.shots-link');
+if (shortcut && shots.length) preview(shortcut, 0);
 
 viewer.querySelector('.previous').onclick = () => showShot(current - 1);
 viewer.querySelector('.next').onclick = () => showShot(current + 1);
