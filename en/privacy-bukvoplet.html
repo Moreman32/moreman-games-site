@@ -127,16 +127,17 @@
       <h1>Privacy Policy — Bukvoplet</h1>
 
       <p><strong>Effective Date:</strong> August 1, 2026<br>
-      <strong>Last Updated:</strong> December 19, 2026</p>
+      <strong>Last Updated:</strong> December 27, 2026</p>
 
       <p><strong>Bukvoplet</strong> is a mobile game developed by <strong>Moreman Games</strong>. We respect your privacy and are committed to protecting player data. This Privacy Policy describes what information may be collected, how it is used, and what rights you have.</p>
 
       <h2>1. What data we collect</h2>
-      <p>In version 2.0, cloud saving is optional. You can play Bukvoplet without signing up. If you choose cloud saving, enter an email address and a password. We use Google Firebase Authentication for registration, email verification, sign-in and password recovery. Your Firebase user ID links your account to your cloud level.</p>
+      <p>You can play without signing up. For email sign-in on Android, Firebase Authentication uses your email address and password for sign-in, email verification and account recovery. Your Firebase user ID links your account to your saves.</p>
       <p>The app and its SDKs may process the following data.</p>
       <ul>
-        <li>Device information: model, OS, language, region, IP (anonymized)</li>
-        <li>Unique identifiers: IDFA (iOS), AAID (Android), Firebase Installation ID and/or identifiers related to messaging and analytics</li>
+        <li>Device information: model, OS, language, region, IP address, which can indicate approximate location</li>
+        <li>Device and installation identifiers including Firebase Installation ID. Access to advertising IDs depends on device permissions.</li>
+        <li>Purchase information, transaction status and game performance data</li>
         <li>Gameplay data: progress, time spent, ad interactions</li>
         <li>Diagnostics: crashes, errors, logs</li>
         <li>Advertising data: impressions, clicks, anti-fraud protection</li>
@@ -146,7 +147,7 @@
       <ul>
         <li>Running the app and saving progress</li>
         <li>Gameplay analytics and quality improvements</li>
-        <li>Displaying and personalizing ads (with your consent)</li>
+        <li>Ad delivery. On Android, ads may be personalized with your consent.</li>
         <li>Fraud prevention and security</li>
         <li>App updates and bug fixing</li>
       </ul>
@@ -154,18 +155,19 @@
       <h2>3. Third-party services and SDKs</h2>
       <p>We may use third-party services and SDKs, which may vary by platform and app version:</p>
       <ul>
-        <li><strong>Unity Ads</strong> — advertising and analytics (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">privacy policy</a>)</li>
+        
         <li><strong>Google Mobile Ads (AdMob)</strong> — ad delivery, ad measurement, and consent management (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>)</li>
-        <li>The Android version uses Yandex Mobile Ads through AdMob to serve ads in Russia. When permission is available, the SDK may receive the device advertising ID to serve ads. (<a href="https://ads.yandex.com/helpcenter/en/dev/android/app-privacy-android">Yandex Mobile Ads SDK</a>)</li>
+        <li>In Russia, AdMob may serve Yandex interstitial and rewarded ads on Android and iPhone. The SDK includes AppMetrica. These services may process device information, ad impressions and diagnostics. On iPhone, the game requests non-personalized ads, disables the publisher first-party ID in Google Mobile Ads and disables location tracking in the Yandex SDK. <a href="https://ads.yandex.com/helpcenter/en/dev/ios/app-privacy-apple">iOS</a> · <a href="https://ads.yandex.com/helpcenter/en/dev/android/app-privacy-android">Android</a></li>
         <li><strong>Firebase Analytics</strong> — usage analytics (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>)</li>
         <li>Firebase Crashlytics and Remote Config for crash reporting and app configuration (<a href="https://firebase.google.com/support/privacy">Firebase</a>)</li>
-        <li><strong>Firebase Auth</strong> — authentication services and related technical identifiers (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>)</li>
-        <li><strong>Firebase Firestore</strong> — app data storage and synchronization (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>)</li>
-        <li><strong>Firebase Messaging</strong> — push notification delivery and related message tokens/identifiers (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>)</li>
+        <li><strong>Firebase Auth</strong> (Android) — authentication services and related technical identifiers (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>)</li>
+        <li><strong>Firebase Firestore</strong> (Android) — app data storage and synchronization (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>)</li>
+        
       </ul>
 
       <h2>4. Data transfer and storage</h2>
-      <p>When you choose to save, the game stores your level number in Cloud Firestore in the European eur3 location. Coins, hints, unfinished puzzles and rewards stay on your device. Uninstalling the game may remove local progress and does not delete your cloud account. You can change your analytics choice separately in the main menu.</p>
+      <p>On iPhone, the game saves progress on the device without an account. A separate copy of the level and coin balance is stored in this iPhone’s local Keychain. The game restores these values after reinstallation if the record is still available. This copy does not move to a new phone. Deleting the app can remove game data, including unfinished puzzles and hints.</p>
+      <p>On Android, in versions with “Уровень и монеты” (Level and coins), signing in turns on automatic coin sync, including purchases, rewards and spending. Transfer your level manually. Sign in again after restarting. Earlier versions with “Сохранение уровня” (Save level) keep coins on the device. Cloud Firestore (European region eur3) stores your saved level, balance and cumulative balance change for each installation. The game generates a random identifier for each installation per account. You can change your analytics choice separately in the main menu. Hints and unfinished puzzles stay on your device. Uninstalling the game may remove local progress. Your cloud account remains active.</p>
       <p>Service providers may process technical data in the EU, the US and other countries. We do not sell your data.</p>
 
       <h2>5. Legal basis</h2>
@@ -187,16 +189,17 @@
 
       <h2>7. User controls</h2>
       <ul>
-        <li>Reset IDFA/AAID through device settings</li>
-        <li>Disable personalized ads via iOS/Android settings</li>
-        <li>Limit analytics through in-app or device settings</li>
+        <li>On iPhone, the game does not request access to Apple’s advertising identifier (IDFA). Services may use the IP address, approximate region and technical identifiers to serve non-personalized ads.</li>
+        <li>To enable Firebase Analytics and crash reporting, tap “Помочь улучшить игру” (Help improve the game) on the main menu. Both are off by default. To opt out, tap “Аналитика включена” (Analytics on) and choose “Отказаться” (Decline). This choice does not affect rewards.</li>
+        <li>Use “Настройки рекламы” (Ad settings) to change your ad choices where available. On Android, you can manage your advertising ID in device settings.</li>
+        <li>If you email support, we receive your email address, message and attachments to handle your request. Please leave out passwords, verification codes and payment details.</li>
       </ul>
 
       <h2>8. Security</h2>
       <p>We use secure transmission (HTTPS) and trusted SDKs. However, no method of storage or transmission can be guaranteed to be completely secure.</p>
 
       <h2>9. Data retention</h2>
-      <p>Technical and analytics data are stored only as long as necessary for the stated purposes. Account and cloud level data are kept while the account exists.</p>
+      <p>Technical and analytics data are stored only as long as necessary for the stated purposes. Account data, saved levels, cloud balances and per-installation balance changes are kept while the account exists.</p>
 
       <h2>10. Changes</h2>
       <p>We may update this Privacy Policy. The effective date will be updated at the top of the document.</p>
