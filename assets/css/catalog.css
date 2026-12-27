@@ -496,12 +496,37 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
 /* Cyprus Explore */
 .applications { margin-top: clamp(22px,2vw,34px); }
 .applications .card:not([hidden]) {
+  --coast-width: 66%; isolation: isolate;
   display: grid; grid-template-columns: 1.05fr 1fr; column-gap: 5%; grid-template-rows: 1fr auto auto 1fr;
   align-items: center; padding: 2.7% 4.5%; border-radius: var(--curve); border: 1px solid #afdbff33;
   background:
     linear-gradient(90deg, #121423 12%, #10172a 39%, #0c1932ad 67%, #0e1a3591),
     linear-gradient(0deg,#0b193885,transparent 90%),
-    url('/images/cyprus-explore-splash.jpg') right bottom / 66% auto no-repeat, #131727;
+    url('/images/cyprus-explore-splash.jpg') right bottom / var(--coast-width) auto no-repeat, #131727;
+}
+/* The water occupies the bottom 376 pixels of the 592 × 1280 illustration.
+   Keep both layers anchored to the same corner when the card changes shape. */
+.applications .sea { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .applications .sea {
+    display: block; position: absolute; inset: 0; z-index: -1; overflow: hidden;
+    border-radius: inherit; pointer-events: none;
+    mask-image: linear-gradient(90deg, transparent 47%, #0008 54%, black 70%);
+  }
+  .sea svg { position: absolute; right: 0; bottom: 0; width: var(--coast-width); }
+  .sea use:first-child { animation: swell 12s ease-in-out -2s infinite; }
+  .sea use:nth-child(2) { animation: ripple 8.6s ease-in-out -4s infinite; }
+  .sea use:nth-child(3) { animation: ripple 6.7s ease-in-out -1s infinite reverse; }
+  .sea.offscreen use { animation-play-state: paused; }
+  @keyframes swell {
+    0%, 100% { transform: translate(-5px, 1px); opacity: .03; }
+    52% { transform: translate(6px, -2px); opacity: .19; }
+  }
+  @keyframes ripple {
+    0%, 100% { transform: translate(-6px, 1px); opacity: 0; }
+    35% { opacity: .34; }
+    78% { transform: translate(6px, -1px); opacity: 0; }
+  }
 }
 .applications .project {
   grid-area: 1 / 1 / -1 / -1; display: grid; grid-template: subgrid / subgrid; align-items: center;
@@ -623,11 +648,15 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
   .showroom[data-filter=ios] .tileshift .caption p { font-size: .81rem; }
   .applications { margin-top: 18px; }
   .applications .card:not([hidden]) {
+    /* Keep a strip of water above the phones even when the caption wraps. */
+    --coast-height: 420%;
     grid-template-columns: 1fr; grid-template-rows: auto auto auto; padding: 7% 5% 5%;
     background:
       linear-gradient(0deg, #121423 13%, #10172af2 41%, #0c1932aa 72%, #0e1a35a8),
-      url('/images/cyprus-explore-splash.jpg') right bottom / max(154%, 620px) auto no-repeat, #121423;
+      url('/images/cyprus-explore-splash.jpg') right bottom / auto var(--coast-height) no-repeat, #121423;
   }
+  .applications .sea { mask-image: linear-gradient(black 32%, transparent 47%); }
+  .sea svg { width: auto; height: calc(var(--coast-height) * 376 / 1280); }
   .previews { grid-area: 1 / 1; width: min(94%, 370px); justify-self: center; }
   .applications .art { grid-area: 1 / 1; width: min(30.55%, 120px); padding: min(.94%, 4px); }
   .applications .caption { margin-top: 24px; }
