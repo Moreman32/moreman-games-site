@@ -30,16 +30,29 @@
     window.addEventListener('hashchange', followStory);
   }
 
+  const platforms = ['pc', 'android', 'ios', 'mobile'];
   const showroom = document.querySelector('.showroom');
   if (showroom) {
     const filters = showroom.querySelector('.filters');
     const cards = showroom.querySelectorAll('.card');
+    const apps = document.getElementById('apps');
     const buttons = filters.querySelectorAll('button');
     const languages = document.querySelectorAll('.languages a');
+    const sections = [...document.querySelectorAll('nav a[href^="#"]')].map(link => ({
+      link, target: document.querySelector(link.hash)
+    }));
+    function highlightSection() {
+      const marker = Math.min(280, Math.max(115, innerHeight * .28));
+      const bottom = scrollY > 0 && scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+      for (const {link, target} of sections) {
+        const bounds = target.getBoundingClientRect();
+        const active = bottom ? target.id === 'contact' :
+          bounds.bottom > marker && (target.id === 'projects' || bounds.top <= marker);
+        if (active && !link.hasAttribute('aria-current')) link.setAttribute('aria-current', 'location');
+        if (!active && link.hasAttribute('aria-current')) link.removeAttribute('aria-current');
+      }
+    }
     function display(filter, animate) {
-      // #mobile and #pc are also entry points from the original homepage.
-      if (filter === 'projects' || !filter) filter = 'all';
-      if (!['all', 'pc', 'mobile', 'android', 'ios'].includes(filter)) return;
       if (filter === showroom.dataset.filter) return;
       showroom.dataset.filter = filter;
       for (const button of buttons) {
@@ -58,8 +71,7 @@
           delay += 35;
         }
       }
-      const hash = filter === 'all' ? 'projects' : filter;
-      for (const a of languages) a.hash = filter === 'all' ? '' : hash;
+      apps.hidden = !apps.querySelector('.card:not([hidden])');
       for (const a of showroom.querySelectorAll('.project')) {
         const url = new URL(a.href);
         if (filter === 'all') url.searchParams.delete('from');
@@ -67,23 +79,57 @@
         a.href = url;
       }
     }
+    // Keep platform deep links such as #ios. When #apps occupies the
+    // fragment, carry the platform in the query so Back lands on the app.
+    function syncLinks(hash) {
+      const filter = showroom.dataset.filter;
+      const appPlatform = hash === '#apps' && filter !== 'all' ? filter : '';
+      const url = new URL(location.href);
+      if (appPlatform) url.searchParams.set('platform', appPlatform);
+      else url.searchParams.delete('platform');
+      url.hash = hash;
+      if (url.href !== location.href) history.replaceState(history.state, '', url);
+      for (const a of languages) {
+        a.hash = hash === '#apps' ? hash : filter === 'all' ? '' : filter;
+        a.search = appPlatform ? '?platform=' + appPlatform : '';
+      }
+      highlightSection();
+    }
     for (const button of buttons) {
       button.addEventListener('click', () => {
         const key = button.dataset.filter;
         display(key, true);
-        history.replaceState(history.state, '', '#' + (key === 'all' ? 'projects' : key));
+        syncLinks(key === 'all' ? '#projects' : '#' + key);
       });
     }
-    display(location.hash.slice(1), false);
+    function followSection(animate) {
+      const {hash, search} = location;
+      if (hash === '#apps') {
+        const platform = new URLSearchParams(search).get('platform') || showroom.dataset.filter;
+        const wasHidden = apps.hidden;
+        display(platforms.includes(platform) && platform !== 'pc' ? platform : 'all', animate);
+        // The browser couldn't scroll to a section hidden by the PC filter.
+        if (wasHidden) apps.scrollIntoView();
+      } else if (!hash || hash === '#projects' || hash === '#all') {
+        display('all', animate);
+      } else if (platforms.includes(hash.slice(1))) {
+        display(hash.slice(1), animate);
+      }
+      syncLinks(hash);
+    }
     filters.hidden = false;
-    window.addEventListener('hashchange', () => display(location.hash.slice(1), true));
+    followSection(false);
+    window.addEventListener('hashchange', () => followSection(true));
+    window.addEventListener('scroll', highlightSection, {passive: true});
+    window.addEventListener('resize', highlightSection);
   }
 
   const returnLink = document.querySelector('.game-layout .back, .product .back');
   if (returnLink) {
     const platform = new URLSearchParams(location.search).get('from');
-    if (['pc','android','ios','mobile'].includes(platform)) {
-      returnLink.hash = platform;
+    if (platforms.includes(platform)) {
+      if (returnLink.hash === '#apps') returnLink.search = '?platform=' + platform;
+      else returnLink.hash = platform;
       for (const a of document.querySelectorAll('.languages a')) a.search = '?from=' + platform;
     }
   }

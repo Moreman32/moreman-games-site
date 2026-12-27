@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Moreman Games — игры для ПК и смартфонов</title>
+  <title>Moreman Games — игры и приложения</title>
   <meta name="description" content="Kark and the Totem Path для ПК, мобильные игры TileShift и Буквоплёт и путеводитель Cyprus Explore.">
   <link rel="canonical" href="https://moreman.games/">
   <link rel="alternate" hreflang="ru" href="https://moreman.games/">
   <link rel="alternate" hreflang="en" href="https://moreman.games/en/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Moreman Games">
-  <meta property="og:title" content="Moreman Games — игры для ПК и смартфонов">
+  <meta property="og:title" content="Moreman Games — игры и приложения">
   <meta property="og:description" content="Kark and the Totem Path для ПК, мобильные игры TileShift и Буквоплёт и путеводитель Cyprus Explore.">
   <meta property="og:url" content="https://moreman.games/">
   <meta property="og:image" content="https://moreman.games/images/studio-share.jpg">
@@ -18,7 +18,7 @@
   <link rel="icon" href="/images/favicon.png?v=3">
   <link rel="preload" href="/assets/fonts/manrope.woff" as="font" type="font/woff" crossorigin>
   <style>@media (prefers-reduced-motion: no-preference) and (scripting: enabled) { @view-transition { navigation: auto; } }</style>
-  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio9">
+  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio10">
   <meta name="theme-color" content="#0c0c16">
   <script type="application/ld+json">
 {
@@ -41,14 +41,17 @@
         location.replace('/en/' + location.search);
       }
     } catch {}
-  </script><script defer src="/assets/js/studio.js?v=9"></script>
+  </script>
+  <script defer src="/assets/js/gallery.js?v=9"></script>
+  <script defer src="/assets/js/studio.js?v=10"></script>
 </head>
 <body id="top" class="home">
   <header>
     <div class="wrap top">
       <div class="brand-group"><button class="mascot" type="button" aria-label="Подмигнуть Бусинке"><img src="/images/businka-112.png?v=3" alt="" width="44" height="44"><span class="eyes"></span><span class="paws" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button><a class="brand" href="/">Moreman <b>Games</b></a></div>
       <nav aria-label="Основное меню">
-        <a href="#projects" aria-current="page">Проекты</a>
+        <a href="#projects" aria-current="location">Игры</a>
+        <a href="#apps">Приложения</a>
         <a href="/news.html">Новости</a>
         <a href="/studio.html">О студии</a>
         <a href="/press.html">Для прессы</a>
@@ -61,6 +64,7 @@
     </div>
   </header>
   <main>
+    <h1 class="visually-hidden">Moreman Games — игры и приложения</h1>
     <div class="bulletin">
       <a class="wrap" href="kark-owly-spotlight.html">
         <span class="bulletin-label">Последняя новость</span>
@@ -69,11 +73,11 @@
         <span class="read">Читать <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></span>
       </a>
     </div>
-    <section class="showroom" id="projects" data-filter="all" aria-labelledby="catalog-title">
+    <div class="showroom" data-filter="all">
       <div class="sky" aria-hidden="true"><span></span><span></span></div>
-      <div class="wrap">
+      <section class="wrap games" id="projects" aria-labelledby="games-title">
         <div class="section-head">
-          <h1 id="catalog-title">Игры и приложения</h1>
+          <h2 id="games-title">Игры</h2>
           <div class="filters" role="group" aria-label="Платформа" hidden>
             <button type="button" data-filter="all" aria-pressed="true">Все</button>
             <button type="button" data-filter="pc" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#desktop"/></svg>ПК</button>
@@ -86,7 +90,7 @@
             <a class="project" href="kark.html">
               <div class="art"><img src="/images/kark-steam-cover.webp" width="616" height="353" alt=""></div>
               <div class="caption">
-                <h2>Kark and the Totem Path</h2>
+                <h3>Kark and the Totem Path</h3>
                 <p>Аркадная головоломка для Windows</p>
                 <span class="go"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></span>
               </div>
@@ -100,8 +104,8 @@
             <a class="project" href="tileshift.html">
               <div class="art"><img src="/images/tileshift.webp" width="720" height="1080" alt=""></div>
               <div class="caption">
-                <h2>TileShift</h2>
-                <p>Маджонг с Бусинкой</p>
+                <h3>TileShift</h3>
+                <p><span class="tagline">Маджонг с Бусинкой</span><span class="synopsis">Ищите пары тайлов вместе с кошкой Бусинкой на 800+ уровнях, созданных вручную.</span></p>
                 <span class="go"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></span>
               </div>
             </a>
@@ -114,7 +118,7 @@
             <a class="project" href="bukvoplet.html">
               <div class="art"><img src="/images/bukvoplet-2/cover.webp" width="768" height="1152" alt=""></div>
               <div class="caption">
-                <h2>Буквоплёт 2.0</h2>
+                <h3>Буквоплёт 2.0</h3>
                 <p>Кроссворды на русском</p>
                 <span class="go"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></span>
               </div>
@@ -123,23 +127,39 @@
               <a class="button store" data-store="google_play" data-product="bukvoplet" aria-label="Google Play · Буквоплёт 2.0" data-placement="index" href="https://play.google.com/store/apps/details?id=com.MoremanGames.Bukvoplet&amp;referrer=utm_source%3Dmoreman.games%26utm_medium%3Dwebsite%26utm_campaign%3Dbukvoplet%26utm_content%3Dindex_ru" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a>
             </div>
           </article>
-          <article class="card cyprus-explore" data-os="android ios">
-            <a class="project" href="cyprus-explore.html">
-              <div class="art"><img src="/images/cyprus-explore-splash.jpg" width="592" height="1280" alt=""></div>
-              <div class="caption">
-                <h2>Cyprus Explore</h2>
-                <p>Путеводитель по Кипру</p>
-                <span class="go"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></span>
-              </div>
-            </a>
-            <div class="stores">
-              <a class="button store" data-store="google_play" data-product="cyprus-explore" aria-label="Google Play · Cyprus Explore" data-placement="index" href="https://play.google.com/store/apps/details?id=com.moreman32.cyprusexplore&amp;referrer=utm_source%3Dmoreman.games%26utm_medium%3Dwebsite%26utm_campaign%3Dcyprus-explore%26utm_content%3Dindex_ru" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a>
-              <a class="button store" data-store="app_store" data-product="cyprus-explore" aria-label="App Store · Cyprus Explore" data-placement="index" href="https://apps.apple.com/cy/app/cyprus-explore/id6778148788" target="_blank" rel="noopener"><i class="fa-brands fa-apple" aria-hidden="true"></i> App Store</a>
-            </div>
-          </article>
         </div>
-      </div>
-    </section>
+      </section>
+      <section class="wrap applications" id="apps" aria-labelledby="apps-title">
+        <div class="section-head">
+          <h2 id="apps-title">Приложения</h2>
+        </div>
+        <article class="card cyprus-explore" data-os="android ios">
+          <a class="project" href="cyprus-explore.html">
+            <div class="art"><img src="/images/cyprus-explore-splash.jpg" width="592" height="1280" loading="lazy" alt=""></div>
+            <div class="caption">
+              <h3>Cyprus Explore</h3>
+              <p>Пляжи и достопримечательности Кипра на одной карте. Узнайте, где теплее вода и спокойнее море.</p>
+              <span class="go"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></span>
+            </div>
+          </a>
+          <div class="stores">
+            <a class="button store" data-store="google_play" data-product="cyprus-explore" aria-label="Google Play · Cyprus Explore" data-placement="index" href="https://play.google.com/store/apps/details?id=com.moreman32.cyprusexplore&amp;referrer=utm_source%3Dmoreman.games%26utm_medium%3Dwebsite%26utm_campaign%3Dcyprus-explore%26utm_content%3Dindex_ru" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Google Play</a>
+            <a class="button store" data-store="app_store" data-product="cyprus-explore" aria-label="App Store · Cyprus Explore" data-placement="index" href="https://apps.apple.com/cy/app/cyprus-explore/id6778148788" target="_blank" rel="noopener"><i class="fa-brands fa-apple" aria-hidden="true"></i> App Store</a>
+            <a class="button shots-link" href="cyprus-explore.html#screenshots-heading"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#photos"/></svg>Скриншоты</a>
+          </div>
+          <div class="gallery previews">
+            <a href="/images/cy-screen-1.webp"><img src="/images/cy-screen-1.webp" width="600" height="1297" loading="lazy" alt="Погода на пляже"></a>
+            <a href="/images/cy-screen-2.webp"><img src="/images/cy-screen-2.webp" width="600" height="1297" loading="lazy" alt="Карта Кипра"></a>
+            <a href="/images/cy-screen-3.webp" hidden><img src="/images/cy-screen-3.webp" width="600" height="1297" loading="lazy" alt="Погода и море"></a>
+            <a href="/images/cy-screen-4.webp" hidden><img src="/images/cy-screen-4.webp" width="600" height="1297" loading="lazy" alt="Отзывы"></a>
+            <a href="/images/cy-screen-5.webp" hidden><img src="/images/cy-screen-5.webp" width="600" height="1297" loading="lazy" alt="Избранное"></a>
+            <a href="/images/cy-screen-6.webp" hidden><img src="/images/cy-screen-6.webp" width="600" height="1297" loading="lazy" alt="Информация о пляже"></a>
+            <a href="/images/cy-screen-7.webp" hidden><img src="/images/cy-screen-7.webp" width="600" height="1297" loading="lazy" alt="Достижения"></a>
+            <a href="/images/cy-screen-8.webp" hidden><img src="/images/cy-screen-8.webp" width="600" height="1297" loading="lazy" alt="Рейтинг"></a>
+          </div>
+        </article>
+      </section>
+    </div>
     <section class="wrap latest" id="journal" aria-labelledby="news-title">
       <div class="section-head">
         <h2 id="news-title">Ещё новости</h2>
@@ -193,6 +213,15 @@
       <a href="#top">Наверх ↑</a>
     </div>
   </footer>
+  <dialog id="viewer" aria-label="Cyprus Explore · Скриншоты">
+    <img alt="">
+    <div class="viewer-controls">
+      <button class="previous" aria-label="Предыдущий скриншот">←</button>
+      <output aria-live="polite"></output>
+      <button class="next" aria-label="Следующий скриншот">→</button>
+      <button class="close" aria-label="Закрыть" autofocus>×</button>
+    </div>
+  </dialog>
   <dialog id="movie" aria-labelledby="film-title">
     <div class="film-head">
       <h2 id="film-title">Kark and the Totem Path</h2>
