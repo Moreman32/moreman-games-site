@@ -18,7 +18,7 @@
   <link rel="icon" href="/images/favicon.png?v=3">
   <link rel="preload" href="/assets/fonts/manrope.woff" as="font" type="font/woff" crossorigin>
   <style>@media (prefers-reduced-motion: no-preference) and (scripting: enabled) { @view-transition { navigation: auto; } }</style>
-  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio12">
+  <link rel="stylesheet" href="/assets/css/catalog.css?v=studio13">
   <meta name="theme-color" content="#0c0c16">
   <script type="application/ld+json">
 {
@@ -43,7 +43,7 @@
     } catch {}
   </script>
   <script defer src="/assets/js/gallery.js?v=9"></script>
-  <script defer src="/assets/js/studio.js?v=10"></script>
+  <script defer src="/assets/js/studio.js?v=11"></script>
 </head>
 <body id="top" class="home">
   <header>
@@ -88,7 +88,11 @@
         <div class="shelf">
           <article class="card kark" data-os="pc">
             <a class="project" href="kark.html">
-              <div class="art"><img src="/images/kark-steam-cover.webp" width="616" height="353" alt=""></div>
+              <div class="art">
+                <img src="/images/kark-library.webp" width="600" height="900" alt="">
+                <img class="pc-cover" src="/images/kark-steam-cover.webp" width="616" height="353" loading="lazy" alt="">
+                <span class="arch-glow" aria-hidden="true"></span>
+              </div>
               <div class="caption">
                 <h3>Kark<span class="full-title"> and the Totem Path</span></h3>
                 <p>Аркадная головоломка<span class="platform"> для Windows</span></p>
@@ -102,7 +106,15 @@
           </article>
           <article class="card tileshift" data-os="android ios">
             <a class="project" href="tileshift.html">
-              <div class="art"><img src="/images/tileshift.webp" width="720" height="1080" alt=""></div>
+              <div class="art">
+                <img src="/images/tileshift.webp" width="720" height="1080" alt="">
+                <svg class="twinkles" viewBox="0 0 400 371" aria-hidden="true">
+                  <use href="/assets/tileshift-stars.svg?v=2#dust"/>
+                  <use href="/assets/tileshift-stars.svg?v=2#near"/>
+                  <use href="/assets/tileshift-stars.svg?v=2#far"/>
+                  <use href="/assets/tileshift-stars.svg?v=2#middle"/>
+                </svg>
+              </div>
               <div class="caption">
                 <h3>TileShift</h3>
                 <p><span class="tagline">Маджонг с Бусинкой</span><span class="synopsis">Ищите пары тайлов вместе с кошкой Бусинкой на 800+ уровнях, созданных вручную.</span></p>
@@ -116,7 +128,10 @@
           </article>
           <article class="card bukvoplet" data-os="android">
             <a class="project" href="bukvoplet.html">
-              <div class="art"><img src="/images/bukvoplet-2/cover.webp" width="768" height="1152" alt=""></div>
+              <div class="art">
+                <img src="/images/bukvoplet-2/cover.webp" width="768" height="1152" alt="">
+                <span class="fireflies" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+              </div>
               <div class="caption">
                 <h3>Буквоплёт 2.0</h3>
                 <p>Кроссворды на русском</p>

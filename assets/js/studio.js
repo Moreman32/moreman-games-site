@@ -38,6 +38,13 @@
     const apps = document.getElementById('apps');
     const buttons = filters.querySelectorAll('button');
     const languages = document.querySelectorAll('.languages a');
+    // Pause the decorative lights for each poster that leaves the viewport.
+    if ('IntersectionObserver' in window) {
+      const lights = new IntersectionObserver(entries => {
+        for (const entry of entries) entry.target.classList.toggle('offscreen', !entry.isIntersecting);
+      });
+      for (const art of showroom.querySelectorAll('.shelf .art')) lights.observe(art);
+    }
     const sections = [...document.querySelectorAll('nav a[href^="#"]')].map(link => ({
       link, target: document.querySelector(link.hash)
     }));

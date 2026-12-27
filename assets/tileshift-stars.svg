@@ -10,17 +10,21 @@
       <path d="M-9 0 Q-1.6 -.7 0 -12 Q1.5 -.7 9 0 Q1.5 .7 0 12 Q-1.6 .7 -9 0" fill="#ffdf91"/>
     </g>
   </defs>
-  <g opacity=".86">
+  <g id="near">
     <use href="#star" transform="translate(52 133) scale(.75)"/>
-    <use href="#star" transform="translate(74 106) scale(.35)"/>
-    <use href="#star" transform="translate(30 238) scale(.44)"/>
-    <use href="#star" transform="translate(65 260) scale(.62)"/>
     <use href="#star" transform="translate(342 76) scale(.42)"/>
-    <use href="#star" transform="translate(363 150) scale(.61)"/>
-    <use href="#star" transform="translate(333 217) scale(.94)"/>
     <use href="#star" transform="translate(375 256) scale(.4)"/>
   </g>
-  <g fill="#ffe1a0" opacity=".8">
+  <g id="far">
+    <use href="#star" transform="translate(74 106) scale(.35)"/>
+    <use href="#star" transform="translate(30 238) scale(.44)"/>
+    <use href="#star" transform="translate(333 217) scale(.94)"/>
+  </g>
+  <g id="middle">
+    <use href="#star" transform="translate(65 260) scale(.62)"/>
+    <use href="#star" transform="translate(363 150) scale(.61)"/>
+  </g>
+  <g id="dust" fill="#ffe1a0" opacity=".8">
     <circle cx="23" cy="58" r="1"/>
     <circle cx="72" cy="75" r="1.25"/>
     <circle cx="16" cy="158" r=".75"/>

@@ -646,8 +646,9 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
   .filters button { padding-inline: 7px; }
 }
 
-/* All games get the same frame and artwork area. With a landscape width
-   of W, a 2:3 poster needs a width of W × sqrt((353 / 616) × (2 / 3)). */
+/* Use the three 2:3 posters together and the wide Steam cover in the PC view. */
+.showroom:not([data-filter=pc]) .kark .pc-cover,
+.showroom[data-filter=pc] .kark .art img:not(.pc-cover) { display: none; }
 .shelf .kark { --game-backdrop: url('/images/totem-path.webp'); }
 .shelf .tileshift { --game-backdrop: url('/images/tileshift.webp'); }
 .shelf .bukvoplet { --game-backdrop: url('/images/bukvoplet-2/cover.webp'); }
@@ -670,17 +671,16 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
 }
 /* Use a soft backdrop by default, including in browsers without gradient masks. */
 .showroom[data-filter=all] .shelf .art::before {
-  content: ""; position: absolute; z-index: -1; inset: -10%; pointer-events: none;
+  content: ""; position: absolute; z-index: -2; inset: -10%; pointer-events: none;
   background: var(--game-backdrop) center / cover; opacity: .3; filter: blur(20px);
   mask-image: linear-gradient(black 42%, transparent 92%);
 }
-.showroom[data-filter=all] .shelf .art::after { border: none; z-index: -1; }
+.showroom[data-filter=all] .shelf .art::after { border: none; z-index: -2; }
 .showroom[data-filter=all] .shelf .art img {
   width: 54.9%; border-radius: clamp(7px, .8vw, 12px);
   box-shadow: 0 10px 24px #0007, 0 0 0 1px #ffffff38;
   transition: transform .36s cubic-bezier(.22,.7,.25,1);
 }
-.showroom[data-filter=all] .kark .art img { width: 88.8%; }
 .showroom[data-filter=all] .shelf .caption { margin: auto 5.6%; padding-top: 10px; }
 .showroom[data-filter=all] .shelf h3 { font-size: clamp(1rem, 1.66vw, 1.52rem); }
 .showroom[data-filter=all] .shelf .caption p { font-size: clamp(.75rem, 1.24vw, .96rem); }
@@ -726,22 +726,31 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
   .showroom[data-filter=all] .shelf .caption p { letter-spacing: -.02em; }
 }
 
-/* Frame the original covers with scenery in the unused space. */
+/* The backdrops and their lights stay behind the posters, even on hover. */
+.shelf .art > :is(.arch-glow, .twinkles, .fireflies) {
+  display: none; position: absolute; z-index: -1; pointer-events: none;
+}
+.showroom[data-filter=all] .art .twinkles {
+  display: block; inset: 0; width: 100%; height: 100%; opacity: .8;
+}
+.twinkles use { opacity: .78; }
 @supports (mask-image: linear-gradient(black, transparent)) {
-  /* Centre the arch above the landscape cover and the path below it. */
+  /* Match the horizon on both sides of the poster. */
+  .showroom[data-filter=all] .kark .art {
+    background: radial-gradient(ellipse 75% 78% at 50% 25%, #492b6399, transparent);
+  }
   .showroom[data-filter=all] .kark .art::before {
-    inset: 0; filter: none; opacity: .96;
-    background: var(--game-backdrop) 102% 9% / auto 118% no-repeat;
-    mask-image: radial-gradient(ellipse 48% 49% at 50% 16%, black 34%, transparent);
+    inset: 0 50% 0 0; filter: none; opacity: .63;
+    background: var(--game-backdrop) 68% top / auto 142% no-repeat;
+    mask-image: linear-gradient(transparent 3%, black 43%, #000b 67%, transparent 98%);
   }
   .showroom[data-filter=all] .kark .art::after {
-    background: var(--game-backdrop) 77.5% 38% / auto 160% no-repeat;
-    mask-image: radial-gradient(ellipse 58% 19% at 50% 81%, black 29%, transparent);
-    opacity: .96;
+    inset: 20% 0 0 50%; opacity: .74;
+    background: var(--game-backdrop) 74% top / auto 100% no-repeat;
+    mask-image: linear-gradient(transparent, black 12%, #000c 50%, transparent 98%);
   }
   .showroom[data-filter=all] .tileshift .art::after {
-    background: url('/assets/tileshift-stars.svg') center / contain no-repeat,
-                radial-gradient(ellipse at 50% 33%, #17436355 45%, #12407578 72%, transparent 93%);
+    background: radial-gradient(ellipse at 50% 33%, #17436355 45%, #12407578 72%, transparent 93%);
     mask-image: linear-gradient(black 66%, transparent);
     opacity: .74;
   }
@@ -752,11 +761,11 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
   }
   /* In the side-by-side layout, fade the scene before it reaches the text. */
   @media (max-width: 590px) {
-    .showroom[data-filter=all] .kark .art::before {
-      mask-image: radial-gradient(ellipse 50% 30% at 50% 28%, black 60%, transparent);
+    .showroom[data-filter=all] .kark .art {
+      background: radial-gradient(ellipse 54% 54%, #492b6399, transparent);
     }
     .showroom[data-filter=all] .kark .art::after {
-      mask-image: radial-gradient(ellipse 50% 19% at 50% 81%, black 29%, transparent);
+      mask-image: radial-gradient(ellipse 69% 52% at 44% 41%, black 56%, transparent);
     }
     .showroom[data-filter=all] .tileshift .art::after {
       mask-image: radial-gradient(ellipse 64% 55% at 42% 47%, black 65%, transparent);
@@ -764,6 +773,57 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
     .showroom[data-filter=all] .bukvoplet .art::after {
       mask-image: radial-gradient(ellipse 96% 33% at 15% 68%, black 46%, transparent);
     }
+  }
+}
+
+/* Animate only the light sources, in the unfiltered catalogue. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (mask-image: linear-gradient(black, transparent)) {
+    /* The ring sits at (1083, 95) in the 1438 × 810 backdrop. */
+    .showroom[data-filter=all] .art .arch-glow {
+      display: block; left: 88.75%; top: 29.4%; translate: -50% -50%;
+      width: 20%; aspect-ratio: 1; mix-blend-mode: screen;
+      background: radial-gradient(closest-side, #fff4bf 4%, #ffad4444 12%, #ffd989aa 19%, #ffd66e55 22%, #fc9e3629 44%, transparent);
+      animation: arch-light 6.8s ease-in-out infinite;
+    }
+    @keyframes arch-light {
+      0%, 100% { opacity: .08; }
+      46% { opacity: .88; }
+    }
+  }
+  .showroom[data-filter=all] .twinkles use:not(:first-child) {
+    animation: twinkle 5.7s ease-in-out -1.8s infinite;
+  }
+  .showroom[data-filter=all] .twinkles use:nth-child(3) { animation-duration: 7.3s; animation-delay: -5.3s; }
+  .showroom[data-filter=all] .twinkles use:nth-child(4) { animation-duration: 6.4s; animation-delay: -.6s; }
+  @keyframes twinkle {
+    0%, 100% { opacity: .54; }
+    28% { opacity: 1; }
+    67% { opacity: .34; }
+  }
+  .showroom[data-filter=all] .art .fireflies { display: block; inset: 0; }
+  .fireflies i {
+    position: absolute; width: 8%; aspect-ratio: 1; border-radius: 50%;
+    background: radial-gradient(closest-side, #fffad1 4%, #ffed8c 9%, #ffca4766 17%, #ffac1d25 42%, transparent);
+    animation: firefly var(--flight) ease-in-out var(--phase) infinite,
+               sway var(--sway) ease-in-out var(--phase) infinite alternate;
+  }
+  .fireflies i:nth-child(1) { left: 4%; top: 63%; --flight: 10s; --sway: 3.2s; --phase: -2s; }
+  .fireflies i:nth-child(2) { left: 11%; top: 51%; --flight: 13s; --sway: 4.7s; --phase: -8s; }
+  .fireflies i:nth-child(3) { right: 4%; top: 57%; --flight: 12s; --sway: 3.6s; --phase: -5s; }
+  .fireflies i:nth-child(4) { right: 11%; top: 72%; --flight: 9s; --sway: 4.1s; --phase: -7.3s; }
+  @keyframes sway {
+    from { translate: -38% 0; }
+    to { translate: 38% 0; }
+  }
+  @keyframes firefly {
+    0%, 100% { transform: translateY(40%); opacity: .08; }
+    24% { opacity: .9; }
+    48% { transform: translateY(-98%); opacity: .2; }
+    73% { opacity: .75; }
+  }
+  .showroom .shelf .art.offscreen :is(.arch-glow, .twinkles use, .fireflies i) {
+    animation-play-state: paused;
   }
 }
 
@@ -882,7 +942,7 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
 @media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
   ::view-transition { pointer-events: none; }
   ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .2s; }
-  .card.kark .art img, body.kark .key-art { view-transition-name: kark; }
+  .card.kark .pc-cover, body.kark .key-art { view-transition-name: kark; }
   .card.tileshift .art img, body.tileshift .product-art { view-transition-name: tileshift; }
   .card.bukvoplet .art img, body.bukvoplet .product-art { view-transition-name: bukvoplet; }
   .card.cyprus-explore .art img, body.cyprus-explore .product-art { view-transition-name: cyprus; }
