@@ -196,21 +196,18 @@ html:has(dialog[open]) {
   margin-left: 12px;
 }
 
-.studio, .game-layout, .press, .foot-grid {
+.game-layout, .press, .foot-grid {
   display: grid;
   grid-template-columns: 1fr 1.3fr;
   gap: 6%;
   align-items: start;
 }
-.studio, .press {
+.press {
   border-top: 1px solid var(--line);
   padding: 64px 0 24px;
   margin-top: 30px;
 }
-.studio h2 { margin-top: 12px; }
-.studio p, .press p { font-size: 1.06rem; line-height: 1.75; }
-.studio p + p { margin-top: 12px; }
-.studio .more { display: inline-block; margin: 18px 22px 0 0; }
+.press p { font-size: 1.06rem; line-height: 1.75; }
 .game-layout {
   grid-template-columns: 1fr 1.18fr;
   align-items: center;
@@ -245,18 +242,16 @@ footer { background: #10101b; }
   .game-layout .button { font-size: .85rem; padding-inline: 8px; }
 }
 @media (max-width: 760px) {
-  .studio, .game-layout, .press, .foot-grid { grid-template-columns: 1fr; gap: 24px; }
-  .studio, .press, .foot-grid { padding-block: 36px; }
+  .game-layout, .press, .foot-grid { grid-template-columns: 1fr; gap: 24px; }
+  .press, .foot-grid { padding-block: 36px; }
   .game-layout { padding: 28px 0; }
   .game-layout .hero-copy { grid-area: auto; }
   .key-art { width: 100%; }
   .foot-links { display: flex; flex-wrap: wrap; gap: 12px 24px; }
   .press .button { justify-self: start; padding: 12px 14px; }
-  .studio p, .press p { font-size: 1rem; }
+  .press p { font-size: 1rem; }
 }
 
-.signature { display: flex; align-items: center; gap: 16px; }
-.signature { letter-spacing: -.05em; }
 .media-row {
   display: grid; align-items: center;
   grid-template-columns: 1fr 1.3fr;
@@ -276,8 +271,6 @@ footer { background: #10101b; }
 .logo-preview img { margin: auto; }
 @media (max-width: 760px) {
   .media-row { grid-template-columns: 1fr; gap: 18px; padding-block: 26px; }
-  .signature { gap: 10px; }
-  .signature img { width: 40px; }
 }
 body:is(.tileshift,.bukvoplet,.cyprus-explore) main { background:radial-gradient(ellipse 75% 700px at 16% 160px,var(--tint), transparent); }
 .product h1 { color:var(--accent); }
@@ -292,9 +285,6 @@ details p { padding-top:12px; max-width:70ch; }
 .story p { font-size:1.1rem; line-height:1.8; margin:16px 0; }
 .story .more { display:inline-block; }
 .story .banner { width:100%; border-radius:20px; margin:26px 0; }
-.timeline { padding:0; list-style:none; }
-.timeline li { border-top:1px solid var(--line); padding:18px 0; display:grid; grid-template-columns: minmax(100px,28%) 1fr; gap:14px; }
-.timeline a { color:var(--accent); font-weight:700; }
 .story .portrait-logo { float:right; width:clamp(90px,18vw,164px); margin:0 0 18px 22px; }
 .story h2 { clear:both; }
 @media(max-width:540px){.story .portrait-logo{float:none;margin:0 0 20px;} .story{padding-block:32px;}}
@@ -421,7 +411,7 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
   display: grid; grid-template-columns: repeat(3,minmax(0,1fr));
   gap: clamp(12px,1.8vw,28px);
 }
-.card, .teaser { position: relative; --curve: clamp(13px, 1.25vw, 20px); min-width: 0; }
+.card, .teaser, .studio { position: relative; --curve: clamp(13px, 1.25vw, 20px); min-width: 0; }
 .project { display: block; border-radius: var(--curve); }
 /* Extend the project link through the gaps, keeping the other actions on top. */
 .project::before { content: ""; position: absolute; inset: 0; border-radius: inherit; }
@@ -982,6 +972,114 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
   .entry p { display: none; }
 }
 
+/* Studio introduction, shared with the project history. */
+.studio {
+  isolation: isolate; overflow: hidden; border-radius: var(--curve); border: 1px solid #e4c5ff2c;
+  background: linear-gradient(112deg,#171526,#1a1729 54%,#161420);
+  display: grid; grid-template-columns: 53% 47%; align-items: center;
+  margin-top: clamp(26px,2.7vw,46px); min-height: min(30vw,392px);
+  padding: clamp(34px,3.8vw,56px) min(4.5vw,54px);
+}
+.desk {
+  position: absolute; inset: 0 auto 0 0; width: 62%; z-index: -1; overflow: hidden;
+  transform: scaleX(-1); container-type: size; --center: 50%;
+  mask-image: linear-gradient(90deg,transparent,#0004 19%,black 47%);
+}
+.desk img { width: 100%; height: 100%; object-fit: cover; object-position: var(--center) center; }
+.studio-intro { grid-column: 2; }
+.studio .eyebrow { font-size: .76rem; letter-spacing: .15em; }
+.studio .eyebrow::before { content: ""; width: 24px; height: 1px; background: #ffcd729f; }
+.studio :is(h1,h2), .milestones h2 {
+  font: normal clamp(2rem,4vw,3.75rem)/1.07 Georgia, "Times New Roman", serif;
+  letter-spacing: -.043em; margin: 12px 0 18px;
+}
+.studio h2 span, .studio h1, .milestones h2 { color: #ffda92; }
+.studio p { max-width: 27em; font-size: clamp(1rem,1.3vw,1.1rem); line-height: 1.6; text-wrap: balance; color: #d9d7e5; }
+.studio p + p { margin-top: 12px; }
+.studio-links { display: flex; align-items: center; flex-wrap: wrap; gap: 8px clamp(18px,2.3vw,36px); margin-top: 28px; }
+.studio-link, .press-link {
+  display: inline-flex; align-items: center; min-height: 44px; gap: 8px; border-radius: 11px;
+  font-size: .94rem; font-weight: 700; white-space: nowrap; transition: background .24s,color .24s;
+}
+.studio-link { gap: 16px; padding: 11px 20px; border: 1px solid #ffcd7285; background: #ffcd7210; color: var(--accent); }
+/* Extend the story link across the illustration, keeping the press link above it. */
+.studio-link::before { content: ""; position: absolute; inset: 0; border-radius: var(--curve); }
+.studio-link:is(:hover,:focus-visible,:active) { background: var(--accent); color: #211a24; }
+.press-link { position: relative; color: #e1dfeb; }
+.press-link .icon { width: 18px; height: 18px; }
+.press-link:is(:hover,:focus-visible,:active) { color: var(--accent); }
+
+.about { max-width: 1040px; }
+.about .studio { grid-template-columns: 45% 55%; margin-top: clamp(32px,4vw,60px); padding: 4%; }
+.about .desk { width: 56%; mask-image: linear-gradient(90deg,transparent,black 53%); }
+.about .studio p { font-size: clamp(.95rem,1.25vw,1.06rem); text-wrap: pretty; }
+.milestones { margin-top: clamp(36px,4vw,60px); }
+.milestones h2 { font-size: clamp(1.75rem,3vw,2.6rem); }
+.milestones .press-link { margin-top: 20px; color: var(--accent); }
+.milestones .press-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.timeline { padding: 0; margin: 0; list-style: none; }
+.timeline li { position: relative; }
+.timeline li:not(:last-child)::before {
+  content: ""; position: absolute; top: 50%; left: 6px; height: 100%; width: 1px;
+  background: #ffcd7242; pointer-events: none;
+}
+.timeline a {
+  display: grid; grid-template-columns: 12px 24% 1fr auto; gap: 20px; align-items: center;
+  padding: 17px 6px 17px 0; font-size: .94rem; color: var(--soft);
+}
+.timeline a::before {
+  content: ""; z-index: 1; justify-self: center; width: 6px; height: 6px;
+  border: 1px solid var(--accent); background: var(--ink); border-radius: 50%;
+}
+.timeline strong { color: var(--paper); font-size: 1.09rem; letter-spacing: -.02em; }
+.timeline .icon, .timeline a:is(:hover,:focus-visible) strong { color: var(--accent); }
+.timeline a:is(:hover,:focus-visible)::before { background: var(--accent); box-shadow: 0 0 10px #ffcd7260; }
+.timeline li + li a::after {
+  content: ""; position: absolute; inset: 0 0 auto 32px; height: 1px; background: var(--line);
+}
+@media (max-width: 1000px) {
+  .studio { grid-template-columns: 50% 50%; padding: 3.85% 4.2%; }
+  .desk { width: 60%; }
+  .studio p { font-size: clamp(.92rem,1.55vw,1.05rem); }
+  .studio-links { margin-top: 20px; gap: 8px 18px; }
+  .studio-link, .press-link { font-size: .88rem; }
+  .studio-link { gap: 10px; padding: 9px 14px; }
+}
+@media (max-width: 780px) {
+  .studio { grid-template-columns: 46% 54%; margin-top: 18px; padding: 4% 4.2%; }
+  .studio .eyebrow { font-size: .7rem; }
+  .studio :is(h1,h2) { font-size: clamp(1.95rem,5.1vw,2.35rem); margin: 10px 0 15px; }
+  .studio p, .about .studio p { font-size: .91rem; line-height: 1.55; }
+  .desk { width: 56%; --center: 47%; }
+  .studio-links { margin-top: 18px; gap: 6px 14px; }
+  .studio-links a { font-size: .82rem; gap: 7px; }
+  .studio-link { padding-inline: 10px; }
+}
+@media (max-width: 590px) {
+  .studio, .about .studio { display: block; margin-top: 24px; padding: 0; }
+  .studio .desk {
+    position: relative; width: 100%; aspect-ratio: 1672 / 941; margin-bottom: -4%;
+    mask-image: linear-gradient(black 54%, transparent 98%);
+  }
+  .studio-intro { padding: 0 6% 6%; }
+  .studio :is(h1,h2) { font-size: clamp(1.75rem,8.35vw,2.65rem); margin: 7px 0 12px; }
+  .studio p, .about .studio p { font-size: clamp(.94rem,3.96vw,1.04rem); }
+  .studio-links a { font-size: .88rem; }
+  .studio-link { padding-inline: 14px; }
+  .timeline a { grid-template-columns: 12px 1fr auto; gap: 4px 14px; padding-block: 14px; font-size: .82rem; }
+  .timeline a::before, .timeline .icon { grid-row: 1 / 3; }
+  .timeline .icon { grid-column: 3; }
+  .timeline strong { grid-column: 2; font-size: 1rem; }
+  .timeline li + li a::after { left: 26px; }
+}
+@media (max-width: 380px) {
+  .studio-links a { font-size: .82rem; }
+  .studio-link { padding-inline: 10px; }
+}
+@media (max-width: 350px), (min-width: 591px) and (max-width: 620px) {
+  .studio-links .press-link .icon { display: none; }
+}
+
 /* Direct controls for product media */
 .game-intro {
   background: linear-gradient(0deg, var(--ink), transparent 80%),
@@ -1061,6 +1159,18 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
   }
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .studio-link .icon, .timeline .icon { transition: transform .24s; }
+  :is(.studio-link,.timeline a):is(:hover,:focus-visible) .icon { transform: translateX(4px); }
+  /* Match the illustration's cover crop so the warm light stays on the lamp and sketchbook. */
+  .home .desk::after {
+    content: ""; position: absolute; top: 50%; left: var(--center);
+    width: max(100%, 100cqh * 1672 / 941); aspect-ratio: 1672 / 941;
+    translate: calc(-1 * var(--center)) -50%;
+    background: radial-gradient(ellipse 20% 27% at 85% 28%,#ffc75570,transparent),
+                radial-gradient(ellipse 30% 20% at 75% 82%,#ffb54436,transparent);
+    opacity: 0; transition: opacity .65s;
+  }
+  .studio:has(.studio-link:is(:hover,:focus-visible)) .desk::after { opacity: 1; }
   .previews a:hover { transform: translateY(-4px); }
   .applications .project:hover .art { transform: translateY(-4px); }
   .showroom[data-filter=all] .shelf .project:hover .art img { transform: translateY(-3px) scale(1.018); }
