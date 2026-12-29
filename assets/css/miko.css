@@ -1,0 +1,127 @@
+/* Moreman Games • Words with Miko */
+.applications .card.miko-card:not([hidden]) {
+  display:block; margin-bottom:clamp(16px,2vw,28px); padding:0;
+  background:linear-gradient(90deg,#062936 53%,#06293600 73%),
+    url('/images/miko/book.webp') right 40% / 57% auto no-repeat,#062936;
+}
+.applications .miko-card .project {display:block; padding:4.7% 4.5%; border-radius:inherit}
+.applications .miko-card .caption {width:50%; margin:0; max-width:32rem}
+.applications .miko-card .caption p {color:#ebffff}
+.mk-tag {color:#ffe19b; font-size:.91rem; font-weight:800; letter-spacing:.03em}
+.miko-card .mk-tag {display:block; margin-bottom:12px}
+.miko-pages {--accent:#ffe09f; --soft:#c7c9d6; --sea:#9deddb}
+.mk {padding-bottom:clamp(44px,6vw,90px)}
+.mk p {text-wrap:pretty; font-size:clamp(1rem,1.35vw,1.13rem); line-height:1.65}
+.mk a:not(.mk-btn,.mk-shot) {text-decoration:underline; text-underline-offset:.2em; text-decoration-color:#9deddb66; color:var(--sea)}
+.mk a:hover {text-decoration-thickness:2px; color:#fff}
+.mk .mk-return {display:inline-flex; margin:clamp(20px,3vw,40px) 0 20px; font-size:.92rem; font-weight:700}
+.mk-hero {isolation:isolate; display:grid; overflow:hidden; position:relative; border-radius:clamp(18px,2.4vw,36px); align-items:center; min-height:clamp(405px,45vw,620px); background:#00576a}
+.mk-hero img {position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:75% 50%; z-index:-2}
+.mk-hero::before {content:""; position:absolute; z-index:-1; inset:0; background:linear-gradient(90deg,#00273f9e,#00435f66 29%, transparent 58%)}
+.mk-intro {padding:5%; color:#fffdf4}
+.mk-hero h1 {font-size:clamp(3.9rem,7.8vw,7.5rem); line-height:.97; margin:20px 0; letter-spacing:-.06em; font-weight:800}
+.mk-hero h1 span {color:var(--accent)}
+.mk-hero .mk-intro p {width:36%; font-weight:700; color:#fff; font-size:clamp(1rem,1.7vw,1.5rem); line-height:1.35; text-wrap:balance}
+.mk-btn {display:inline-flex; align-items:center; justify-content:center; min-height:48px; background:var(--accent); color:#172938; font-weight:800; border-radius:50px; padding:12px 24px; margin-top:26px}
+.mk .mk-btn:hover {background:#fff1ce; color:#143947}
+.mk .mk-btn:focus-visible {outline-color:white}
+.mk-row {display:flex; align-items:center; gap:16px; flex-wrap:wrap; justify-content:space-between}
+.mk-block {margin:clamp(46px,6.6vw,90px) 0 0; scroll-margin-top:24px}
+.mk-lead {max-width:49em; margin-top:14px}
+.mk .mk-controls {display:flex; gap:4px; background:#242637; padding:5px; border-radius:30px}
+.mk [hidden] {display:none!important}
+.mk button {font:inherit; font-weight:750; cursor:pointer; color:var(--paper)}
+.mk-controls button {padding:10px 20px; background:none; border:none; border-radius:24px}
+.mk-controls button[aria-pressed=true] {background:var(--sea); color:#133835}
+.mk-deck {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(10px,1.5vw,24px); margin-top:24px}
+.mk .mk-flash {border-radius:24px; display:flex; background:#fffaf0; color:#173d3b; border:0; text-align:left; flex-direction:column; gap:12px; padding:clamp(16px,2.2vw,33px); min-height:192px; justify-content:space-between}
+.mk-flash .mk-answer {font-size:clamp(1.6rem,2.6vw,2.5rem); line-height:1.1; letter-spacing:-.03em; overflow-wrap:anywhere; color:#085848}
+.mk-flash .mk-prompt {font-size:clamp(1.15rem,1.8vw,1.45rem); display:flex; width:100%; align-items:center; gap:12px; justify-content:space-between}
+.mk-flash .mk-prompt svg {padding:10px; height:42px; width:42px; flex-shrink:0; border-radius:50%; background:#fff; color:#02604c}
+.mk-flash .mk-example {font-weight:600; color:#42605f}
+.mk-flash[aria-expanded=true] {background:#dbf7eb}
+.mk-flash[aria-expanded=false] .mk-answer {font-size:1.08rem; text-decoration:underline; text-underline-offset:.24em; font-weight:800}
+.mk-flash[aria-expanded=false] .mk-example {display:none}
+.mk-flash:hover svg, .mk-flash.is-playing svg {background:#006854; color:white}
+.mk-feedback {font-weight:700; margin-top:12px; color:var(--sea)}
+.mk .mk-retry {display:block; padding:12px 20px; margin:18px auto 0; border:1px solid var(--sea); border-radius:24px; background:transparent; color:var(--sea)}
+.mk .mk-retry:hover {background:var(--sea); color:#133835}
+.mk-note {padding:20px 0 0; max-width:60em}
+.mk-screen {display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(9px,1.8vw,26px); margin:28px 0 0; scroll-margin-top:24px}
+.mk-screen a {display:block; min-width:0; border-radius:19px}
+.mk-screen img {border-radius:16px; width:100%}
+.mk-screen span {display:block; font-size:.94rem; font-weight:700; margin:10px 0 5px}
+.mk-help {border-top:1px solid var(--line); padding-top:28px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px 28px}
+.mk-help div {display:flex; gap:10px 22px; flex-wrap:wrap}
+.mk-help a {display:inline-block; padding-block:6px; font-weight:700}
+.mk-introduction {display:grid; grid-template-columns:minmax(0,1.18fr) minmax(0,1fr); align-items:center; gap:7%}
+.mk-introduction img {border-radius:24px; width:100%; max-height:510px; object-fit:cover; object-position:50% 63%}
+.mk-introduction h2 {max-width:18em}
+.mk-introduction p {margin-top:18px}
+.mk-doc {max-width:800px; margin:0 auto}
+.mk-doc article {padding-top:18px}
+.mk-doc h1 {font-size:clamp(2rem,4.35vw,3.8rem); margin:16px 0 22px; line-height:1.15; overflow-wrap:anywhere}
+.mk-doc h2 {font-size:clamp(1.38rem,2.4vw,1.85rem); line-height:1.25; margin:33px 0 12px}
+.mk-doc p {margin:14px 0; line-height:1.73}
+.mk-doc .mk-big {font-weight:600; font-size:clamp(1.1rem,2vw,1.37rem); color:#f8f6ec}
+.mk-cover {border-radius:20px; margin:28px 0; width:100%}
+.mk-doc .mk-btn {margin-top:10px}
+.mk-info {padding:20px 24px; border-radius:20px; background:#113137; margin:24px 0}
+.mk-info p {color:#e2fff9; margin:0}
+.mk-help a, .mk-doc a {overflow-wrap:anywhere}
+@media (max-width:960px) {
+  .mk-hero img {object-position:67% 50%}
+  .mk-intro {padding:4%}
+  .mk-hero .mk-intro p {width:41%}
+  .mk-deck {gap:12px}
+  .mk-flash .mk-prompt svg {padding:8px; width:36px; height:36px}
+  .mk-doc {padding-inline:1%}
+}
+@media (max-width:760px) {
+  .mk-hero {display:flex; flex-direction:column; align-items:stretch}
+  .mk-hero img {display:block; position:static; height:auto; aspect-ratio:1.65; object-position:right; margin-bottom:-3px}
+  .mk-hero::before {background:none}
+  .mk-intro {padding:24px; background:#063b48}
+  .mk-hero h1 {font-size:clamp(2.1rem,9vw,3.35rem); margin:12px 0 14px; letter-spacing:-.04em}
+  .mk-hero h1 br {display:none}
+  .mk-hero .mk-intro p {width:100%; text-wrap:pretty}
+  .mk-btn {margin-top:20px; padding-inline:20px}
+  .mk-deck {grid-template-columns:1fr; margin-top:18px}
+  .mk .mk-flash {min-height:110px; gap:9px; border-radius:18px; padding:16px 20px 19px}
+  .mk .mk-controls {width:100%}
+  .mk .mk-controls button {padding-inline:6px; flex:1 1 50%; font-size:.94rem}
+  .mk-screen {grid-template-columns:repeat(2,1fr); gap:19px 12px}
+  .mk-screen img {border-radius:11px}
+  .mk-introduction {display:block}
+  .mk-introduction img {display:none}
+  .mk-doc h1 {font-size:clamp(1.68rem,6.9vw,2.8rem)}
+  .mk-doc .mk-info {padding:16px}
+  .mk-help div {flex-direction:column; align-items:flex-start}
+  .applications .card.miko-card:not([hidden]) {background:linear-gradient(0deg,#062936 0%, #062936 50%,transparent 67%), url('/images/miko/book.webp') top right / auto 56% no-repeat, #062936}
+  .applications .miko-card .project {padding:48% 6% 6%}
+  .applications .miko-card .caption {width:100%}
+  .miko-card .mk-tag {margin:8px 0 10px}
+}
+@media (prefers-reduced-motion:no-preference) {
+ .mk-screen img {transition:transform .18s ease}
+ .mk-screen a:hover img {transform:translateY(-5px)}
+}
+
+.mk .game-layout {display:block; padding:0}
+.mk .mk-screen {gap:clamp(10px,1.8vw,22px)}
+.mk .mk-screen .mk-shot {border:0; overflow:visible}
+
+@media (min-width:761px) and (max-width:1070px) {
+  .applications .card.miko-card:not([hidden]) {background-size:100% 100%,auto 111%}
+}
+.archive .teaser.miko-news {background:#0b3140}
+.archive .miko-news > img {
+  width:78%; height:100%; min-height:0; top:0; translate:0; object-position:72% 45%;
+  mask-image:linear-gradient(90deg,transparent 23%,black 58%);
+}
+@media (max-width:680px) {
+ .archive .teaser.miko-news {display:block; padding:0 6% 6%}
+ .archive .miko-news > img {position:static; width:114%; max-width:none; height:auto; aspect-ratio:2/1; margin:0 -7% 3%; mask-image:linear-gradient(180deg,black 78%,transparent 100%)}
+ .archive .miko-news p {max-width:none}
+ .archive .miko-news .read {margin-top:16px}
+}

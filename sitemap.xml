@@ -201,4 +201,65 @@
   <url><loc>https://moreman.games/en/bukvoplet-release.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/bukvoplet-release.html"/><xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/bukvoplet-release.html"/></url>
   <url><loc>https://moreman.games/bukvoplet-2.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/bukvoplet-2.html"/><xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/bukvoplet-2.html"/></url>
   <url><loc>https://moreman.games/en/bukvoplet-2.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/bukvoplet-2.html"/><xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/bukvoplet-2.html"/></url>
+  <!-- Words with Miko -->
+  <url>
+    <loc>https://moreman.games/miko.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/miko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/miko.html"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://moreman.games/en/miko.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/miko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/miko.html"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://moreman.games/miko-announcement.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/miko-announcement.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/miko-announcement.html"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://moreman.games/en/miko-announcement.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/miko-announcement.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/miko-announcement.html"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://moreman.games/support-miko.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/support-miko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/support-miko.html"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://moreman.games/en/support-miko.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/support-miko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/support-miko.html"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://moreman.games/privacy-miko.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/privacy-miko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/privacy-miko.html"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://moreman.games/en/privacy-miko.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/privacy-miko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/privacy-miko.html"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://moreman.games/terms-miko.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/terms-miko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/terms-miko.html"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://moreman.games/en/terms-miko.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moreman.games/terms-miko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moreman.games/en/terms-miko.html"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
 </urlset>
