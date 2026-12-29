@@ -752,16 +752,20 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
 .showroom[data-filter=all] .shelf .caption p { font-size: clamp(.75rem, 1.24vw, .96rem); }
 .showroom[data-filter=all] .shelf .stores { display: grid; grid-template-columns: 1fr 1fr; margin: 18px 5.6% 6%; }
 .showroom[data-filter=all] .shelf .button { padding-inline: 5px; }
-.showroom:not([data-filter=all]) .game-shots { display: none; }
+.showroom[data-filter=all] .shelf .button:only-child { grid-column: 1 / -1; }
 @media (max-width: 1170px) {
   .showroom[data-filter=all] .shelf .go { width: 21px; height: 21px; background: none; border: 0; }
   .showroom[data-filter=all] .shelf .stores { margin-top: 13px; }
   .showroom[data-filter=all] .shelf .button { font-size: .79rem; gap: 5px; }
 }
 @media (max-width: 1000px) {
-  .showroom[data-filter=all] .shelf .stores { grid-template-columns: 1fr; }
   .showroom[data-filter=all] .shelf .button { min-height: 40px; }
   .showroom[data-filter=all] .shelf .caption { padding-top: 6px; }
+}
+@media (min-width: 591px) and (max-width: 940px) {
+  .showroom[data-filter=all] .shelf .button {
+    flex-direction: column; min-height: 58px; gap: 4px; padding-inline: 2px; font-size: .75rem;
+  }
 }
 @media (max-width: 940px) {
   .showroom[data-filter=all] .kark .full-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -786,7 +790,7 @@ nav a:is([aria-current],:hover,:focus-visible)::after { transform: scaleX(1); }
   .showroom[data-filter=all] .shelf .caption { grid-area: 2 / 2; padding: 0; margin: 0 5.5% 0 2%; }
   .showroom[data-filter=all] .shelf h3 { font-size: clamp(.94rem,4.55vw,1.26rem); }
   .showroom[data-filter=all] .shelf .caption p { font-size: clamp(.75rem,3.3vw,.88rem); }
-  .showroom[data-filter=all] .shelf .stores { grid-area: 3 / 2; margin: 10px 5.5% 0 2%; }
+  .showroom[data-filter=all] .shelf .stores { grid-area: 3 / 2; grid-template-columns: 1fr; margin: 10px 5.5% 0 2%; }
 }
 @media (max-width: 350px) {
   .showroom[data-filter=all] .shelf .caption p { letter-spacing: -.02em; }

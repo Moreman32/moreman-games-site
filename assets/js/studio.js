@@ -159,7 +159,7 @@
       movie.addEventListener('close', () => { video.pause(); video.currentTime = 0; });
       document.addEventListener('visibilitychange', () => { if (document.hidden) video.pause(); });
     } else {
-      button.href = button.closest('.card') ? 'kark.html#trailer' : '#trailer';
+      button.href = '#trailer';
     }
   }
 
