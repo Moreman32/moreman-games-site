@@ -47,12 +47,18 @@
     <div class="mk-doc">
       <a class="mk-return" href="miko.html">← Words with Miko</a>
       <article>
-        <div class="mk-tag">Words with Miko · 1.0 &nbsp;·&nbsp; <time datetime="2026-12-29">29 December 2026</time></div>
+        <div class="mk-tag">Words with Miko · 1.0 &nbsp;·&nbsp; <time datetime="2026-12-30">30 December 2026</time></div>
         <h1>Privacy policy</h1>
         <p class="mk-big">This policy covers Words with Miko (Слова с Мико) on iOS and Android and its pages on moreman.games. Dmitrii Nemtsov of Moreman Games is responsible for the app and support requests.</p>
         <h2>Learning on your device</h2>
         <p>No account is needed. The app keeps language choices, settings, answers, favourites, review schedules, learning history, results and drafts on your device to resume lessons and show progress. Each language has its own profile. Guest answers are discarded when you leave guest mode.</p>
-        <p>The app does not send study history, voice or identifiers to the developer. It has no ads, analytics SDKs, tracking, data sales or developer-operated sync.</p>
+        <p>If your version includes “Настройки” → “Облако и статистика”, you can choose sync and statistics independently. Both are off by default. Versions without this setting have no cloud sync or analytics. We do not sell your data or show ads. <a href="#delete-account">Delete your account and data</a>.</p>
+        <h2>Sign-in and progress transfer</h2>
+        <p>Google Firebase Authentication processes your email address, password, account identifier, IP address and technical security data for sign-in and recovery. The app does not save the password itself. Google keeps logged IP addresses for a few weeks. After account deletion is initiated, Firebase Authentication removes the remaining login data from live and backup systems within 180 days. After verifying your email you can enable each language separately.</p>
+        <p>If you enable sync, Google Cloud Firestore (Frankfurt, Germany, EU) stores the selected course history, answers, favourites, review schedule, streak, course settings and drafts under your account ID so you can resume on another device. Your account and authorised project administrators can access the data. Copies exclude voice recordings and transcripts. Data is encrypted in transit. Turning off sync stops updates and leaves the existing copy in the cloud until account deletion.</p>
+        <h2>Optional statistics</h2>
+        <p>Collection is off by default. With your consent Google Analytics for Firebase processes an app instance identifier, app and device information, sessions, approximate IP-based location (country, region or city), course language, exercise types and results to measure lesson completion and return visits. The app does not add your email, account ID, audio or answer text to analytics events. Statistics are not used for advertising tracking.</p>
+        <p>Turn off “Статистика занятий” at any time to withdraw consent. The app will stop collection and reset the local analytics identifier. Existing aggregate reports remain. Google Analytics keeps individual event data for 2 months and user-level analytics data for 14 months. New activity resets the 14-month period. These limits do not apply to aggregate reports. Google services may process data outside your country. Firebase SDKs may also send technical app, device and OS version information when connecting to run the services. <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
         <h2>Microphone, speech and playback</h2>
         <p>Recording begins only when you choose to record and grant microphone access. A clip of up to 30 seconds lets you compare your speech with a sample. Android holds it in memory and iOS uses a temporary file. You can delete the clip immediately. Moving to a different task clears it. Progress backups exclude recordings.</p>
         <p>On request, compatible devices can transcribe a recording locally with permission. You can revoke microphone and speech permissions in system settings and continue lessons without them.</p>
@@ -62,6 +68,10 @@
         <h2>Files, retention and deletion</h2>
         <p>Local progress stays on the device until you delete the app with its data or clear storage. Importing replaces the selected profile and may leave a previous version on the device so you can undo the import.</p>
         <p>You choose where to save an exported JSON file. It includes readable answers, history and drafts without password protection. Keep it private. Delete exports and backups separately wherever you saved them. System backups, cloud folders, keyboards and printing are subject to their providers’ settings and terms.</p>
+        <h2 id="delete-account">Delete your account and cloud data</h2>
+        <p>Sign in to the account you want to delete. Open “Настройки” → “Облако и статистика” → “Удалить аккаунт” and confirm with your password. This deletes the account and both cloud courses. Local data on each device, file exports and system backups must be removed separately.</p>
+        <p>Without the app, <a href="mailto:support@moreman.games?subject=Miko%20account%20deletion">request deletion by email</a>. Write to support@moreman.games from your account address with the subject “Miko account deletion”. We will verify that the address belongs to you and confirm the outcome. Never send a password, verification code or backup file.</p>
+        <p>Signing out or uninstalling the app leaves cloud data intact. Turn off “Статистика занятий” on each device to stop statistics. Analytics events do not include your account ID. Aggregate reports remain. <a href="support-miko.html#delete-account">Help with deletion</a>.</p>
         <h2>Email support</h2>
         <p>The card report button only copies a description. If you send an email to <a href="mailto:support@moreman.games">support@moreman.games</a>, the developer and email provider receive your sender address, message and any attachments you choose. This information is used to reply and resolve the issue. Correspondence is kept in the support mailbox while the request is being handled. Write from the same address to request access, correction or deletion.</p>
         <h2>Visiting this website</h2>
