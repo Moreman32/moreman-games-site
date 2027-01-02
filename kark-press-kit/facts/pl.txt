@@ -9,9 +9,9 @@ Producent i wydawca: Moreman Games (niezależny twórca z Cypru). Gatunek: logic
 
 Interfejs i napisy w 16 językach, w tym polskim. Opcje głosu w demie: angielski, rosyjski, hiszpański, brazylijski portugalski, chiński i japoński (możliwe użycie angielskiego jako głosu zapasowego). Polski interfejs i napisy, bez osobnego dubbingu.
 
-Narzędzia generatywnej AI wykorzystano do części ilustracji, materiałów marketingowych, muzyki, głosów, szkiców fabuły i tłumaczeń. Projekt gry i mechaniki są dziełem twórcy; materiały zostały wybrane, opracowane i przetestowane. Żadna treść nie jest generowana podczas gry.
+Twórca osobiście przepisał końcowy tekst fabuły; projekt gry i mechaniki są również jego dziełem. Narzędzia generatywnej AI wykorzystano do części ilustracji, materiałów marketingowych, muzyki, głosów i tłumaczeń. Materiały zostały wybrane, opracowane i przetestowane. Żadna treść nie jest generowana podczas gry.
 
-Źródło obrazów: Moreman Games. Proponowana zgoda redakcyjna, po zatwierdzeniu przez studio: używanie obrazów w materiałach o grze z podaniem źródła, bez odsprzedaży i osobnej redystrybucji zasobów.
+Źródło obrazów: Moreman Games. Zgoda redakcyjna udzielona przez studio: używanie obrazów w materiałach o grze z podaniem źródła, bez odsprzedaży i osobnej redystrybucji zasobów.
 
 Steam: https://store.steampowered.com/app/5203310/
 Gameplay Trailer: https://store.steampowered.com/app/5203310/#game_highlights

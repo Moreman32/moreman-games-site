@@ -23,7 +23,7 @@ Languages of interface and subtitles: English, Russian, French, Italian, German,
 Demo voice choices: English, Russian, Spanish, Brazilian Portuguese, Chinese and Japanese. Some lines/languages may use English fallback. German is text/subtitles, not a German dub; Traditional Chinese and Latin American Spanish do not have separately recorded dubs. Japanese voice is offered in the demo; full-game language features remain subject to the final Steam listing.
 
 AI DISCLOSURE
-Generative AI tools were used during development for portions of artwork, marketing images, music, voice recordings, story drafts and translations. The game design and mechanics are the developer's work; material is selected, edited and tested by the studio. Nothing is generated while playing. See the Steam disclosure for the published details.
+The final story text was personally rewritten by the developer, and the game design and mechanics are the developer's work. Generative AI tools were used for portions of artwork, marketing images, music, voice recordings and translations during development; the materials were selected, edited and tested by the studio. Nothing is generated while playing. See the Steam disclosure for the published details.
 
 LINKS
 Steam and free demo: https://store.steampowered.com/app/5203310/

@@ -23,7 +23,7 @@ Interfaz y subtítulos: 16 idiomas, incluidos español de España y español lat
 Opciones de voz de la demo: inglés, ruso, español, portugués de Brasil, chino y japonés. Algunas líneas e idiomas pueden utilizar la voz inglesa de apoyo. No hay un doblaje separado al español latinoamericano ni al chino tradicional; alemán: interfaz y subtítulos, con voz inglesa. Los idiomas de la versión completa se confirmarán en Steam.
 
 TRANSPARENCIA SOBRE IA
-Durante el desarrollo se utilizaron herramientas de IA generativa para partes del arte, imágenes promocionales, música, voces, borradores narrativos y traducciones. El diseño y las mecánicas son obra del desarrollador; los materiales se seleccionaron, editaron y probaron. No se genera contenido durante la partida. La ficha de Steam incluye la declaración.
+El desarrollador reescribió personalmente el texto final de la historia; el diseño y las mecánicas son obra suya. Durante el desarrollo se utilizaron herramientas de IA generativa para partes del arte, imágenes promocionales, música, voces y traducciones. Los materiales se seleccionaron, editaron y probaron. No se genera contenido durante la partida. La ficha de Steam incluye la declaración.
 
 ENLACES
 Steam y demo gratuita: https://store.steampowered.com/app/5203310/

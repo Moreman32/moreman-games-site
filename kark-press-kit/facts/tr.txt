@@ -9,9 +9,9 @@ Geliştirici ve yayıncı: Moreman Games (Kıbrıs merkezli bağımsız gelişti
 
 Arayüz ve altyazılar Türkçe dahil 16 dilde. Demo ses seçenekleri: İngilizce, Rusça, İspanyolca, Brezilya Portekizcesi, Çince ve Japonca (bazı repliklerde İngilizce yedek ses kullanılabilir). Türkçe metin ve altyazı, ayrı Türkçe dublaj yok.
 
-Bazı görseller, tanıtım görselleri, müzik, sesler, hikâye taslakları ve çevirilerin üretiminde üretken yapay zekâ araçları kullanılmıştır. Oyun tasarımı ve mekanikler geliştiriciye aittir; içerik seçilmiş, düzenlenmiş ve test edilmiştir. Oyun sırasında içerik üretilmez.
+Hikâyenin son metnini geliştirici bizzat yeniden yazmıştır; oyun tasarımı ve mekanikler de kendi eseridir. Bazı görseller, tanıtım görselleri, müzik, sesler ve çevirilerin üretiminde üretken yapay zekâ araçları kullanılmıştır. İçerik seçilmiş, düzenlenmiş ve test edilmiştir. Oyun sırasında içerik üretilmez.
 
-Görsel kredisi: Moreman Games. Stüdyo onayına tabi önerilen editoryal izin: görselleri oyuna ilişkin editoryal içerikte Moreman Games’e atıfla kullanın; yeniden satış veya bağımsız varlık dağıtımı dahil değildir.
+Görsel kredisi: Moreman Games. Stüdyo tarafından verilen editoryal kullanım izni: görselleri oyuna ilişkin editoryal içerikte Moreman Games’e atıfla kullanın; yeniden satış veya bağımsız varlık dağıtımı dahil değildir.
 
 Steam: https://store.steampowered.com/app/5203310/
 Gameplay Trailer: https://store.steampowered.com/app/5203310/#game_highlights

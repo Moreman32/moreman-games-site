@@ -9,9 +9,9 @@ Sviluppatore ed editore: Moreman Games, sviluppatore indipendente con sede a Cip
 
 Interfaccia e sottotitoli: 16 lingue, incluso l’italiano. Opzioni vocali della demo: inglese, russo, spagnolo, portoghese brasiliano, cinese e giapponese; possibili fallback in inglese. Italiano in testo e sottotitoli, senza doppiaggio dedicato.
 
-Strumenti di IA generativa sono stati usati per parte delle illustrazioni, immagini promozionali, musica, voci, bozze narrative e traduzioni. Il design e le meccaniche sono opera dello sviluppatore; i contenuti sono selezionati, modificati e testati. Non vengono generati contenuti durante il gioco.
+Lo sviluppatore ha riscritto personalmente il testo finale della storia; il design e le meccaniche sono opera sua. Strumenti di IA generativa sono stati usati per parte delle illustrazioni, immagini promozionali, musica, voci e traduzioni. I materiali sono stati selezionati, modificati e testati. Non vengono generati contenuti durante il gioco.
 
-Credito: Moreman Games. Permesso editoriale proposto, subordinato all’approvazione dello studio: utilizzo delle immagini per parlare del gioco con attribuzione; nessuna rivendita o ridistribuzione separata delle risorse.
+Credito: Moreman Games. Permesso editoriale concesso dallo studio: utilizzo delle immagini per parlare del gioco con attribuzione; nessuna rivendita o ridistribuzione separata delle risorse.
 
 Steam: https://store.steampowered.com/app/5203310/
 Gameplay Trailer: https://store.steampowered.com/app/5203310/#game_highlights

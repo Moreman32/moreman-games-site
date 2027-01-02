@@ -9,9 +9,9 @@ Entwickler und Publisher: Moreman Games, unabhängiger Entwickler mit Sitz auf Z
 
 Oberfläche und Untertitel in 16 Sprachen, einschließlich Deutsch. Deutsche Texte und Untertitel mit englischer Sprachausgabe; keine deutsche Synchronisation. Demo-Sprachauswahl: Englisch, Russisch, Spanisch, brasilianisches Portugiesisch, Chinesisch und Japanisch (mit möglichem englischen Fallback).
 
-Generative KI-Tools wurden für Teile der Illustrationen, Marketingbilder, Musik, Stimmen, Textentwürfe und Übersetzungen eingesetzt. Spieldesign und Mechaniken stammen vom Entwickler; Inhalte wurden ausgewählt, bearbeitet und getestet. Während des Spiels werden keine Inhalte generiert.
+Der Entwickler hat den endgültigen Text der Geschichte selbst neu geschrieben; Spieldesign und Mechaniken stammen ebenfalls von ihm. Generative KI-Tools wurden für Teile der Illustrationen, Marketingbilder, Musik, Stimmen und Übersetzungen eingesetzt. Die Materialien wurden ausgewählt, bearbeitet und getestet. Während des Spiels werden keine Inhalte generiert.
 
-Bildnachweis: Moreman Games. Vorgeschlagene redaktionelle Freigabe, nach Zustimmung des Studios: Verwendung dieser Bilder für redaktionelle Berichterstattung über das Spiel mit Namensnennung; kein Weiterverkauf oder separate Verbreitung der Assets.
+Bildnachweis: Moreman Games. Redaktionelle Freigabe des Studios: Verwendung dieser Bilder für redaktionelle Berichterstattung über das Spiel mit Namensnennung; kein Weiterverkauf oder separate Verbreitung der Assets.
 
 Steam: https://store.steampowered.com/app/5203310/
 Gameplay Trailer: https://store.steampowered.com/app/5203310/#game_highlights
