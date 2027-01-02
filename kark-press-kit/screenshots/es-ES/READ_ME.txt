@@ -1,0 +1,1 @@
+La exportación oficial del 22 de diciembre incluye capturas en español latinoamericano (carpeta es-LatAm). No se proporciona otra serie con la etiqueta es-ES porque no hay una captura independiente de esa variante en las exportaciones actuales. La ficha de prensa en español de España está en facts/es-ES.txt.
